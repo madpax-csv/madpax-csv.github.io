@@ -1,0 +1,11 @@
+---
+title: "CV"
+---
+
+[Download my CV (PDF)](files/Paxson_CV.pdf){.pill .solid}
+
+```{=html}
+<object data="files/Paxson_CV.pdf" type="application/pdf" width="100%" height="900px">
+  <p>Your browser can't show the PDF here. <a href="files/Paxson_CV.pdf">Download it instead.</a></p>
+</object>
+```

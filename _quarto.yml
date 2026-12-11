@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: docs   # GitHub Pages serves the site from this folder
+
+website:
+  title: "Maddy Paxson"
+  site-url: "https://madpax-csv.github.io"
+  description: "Maddy Paxson, PhD student in Psychology and Social Policy at Princeton University."
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: cv.qmd
+        text: CV
+      - href: contact.qmd
+        text: Contact
+  page-footer:
+    center: "© 2026 Maddy Paxson · Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    toc: false
+    page-layout: article

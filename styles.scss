@@ -1,0 +1,71 @@
+/*-- scss:defaults --*/
+// Maddy — Warm brand
+$cream: #F6EFE4; $paper: #FBF7F0; $sand: #EDE3D2; $espresso: #3B2A20;
+$warm-brown: #5A4638; $taupe: #6B5647; $light-tan: #BFAF9A; $light-sand: #E4D8C6;
+$cherry: #B3261E; $dark-cherry: #8A1C16; $mustard: #D9A441; $velvet-blue: #2F4E8C;
+
+$body-bg: $cream;
+$body-color: $espresso;
+$primary: $cherry;
+$link-color: $cherry;
+$link-hover-color: $dark-cherry;
+$headings-color: $espresso;
+$navbar-bg: $cream;
+$navbar-fg: $espresso;
+$navbar-hl: $cherry;
+$footer-bg: $cream;
+$footer-fg: $taupe;
+$border-color: $light-tan;
+$font-family-sans-serif: "Inter", Arial, sans-serif;
+$headings-font-family: "Fraunces", Georgia, serif;
+$headings-font-weight: 600;
+$font-size-root: 17px;
+$line-height-base: 1.6;
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Fraunces:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap');
+
+.navbar { border-bottom: 1.5px solid $espresso; }
+.navbar-brand, .navbar-title { font-family: "Fraunces", Georgia, serif; font-weight: 600; }
+.nav-footer { border-top: 1.5px solid $espresso; }
+h2, .h2 { border-bottom: none; margin-top: 2.5rem; }
+.quarto-title .title { font-family: "Fraunces", Georgia, serif; }
+
+// small uppercase labels
+.label { display: block; text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.8rem;
+  font-weight: 600; color: $cherry; margin-bottom: 0.5rem; }
+
+// home hero
+.hero { display: flex; gap: 3rem; align-items: center; margin: 1rem 0 2.5rem; flex-wrap: wrap; }
+.hero-text { flex: 1 1 320px; }
+.hero h1.name { font-family: "Abril Fatface", Georgia, serif; font-weight: 400; font-size: clamp(2.8rem, 7vw, 4.6rem);
+  line-height: 1.05; margin: 0 0 0.75rem; color: $espresso; }
+.hero .role { font-family: "Fraunces", Georgia, serif; font-style: italic; font-size: 1.3rem; color: $warm-brown; margin-bottom: 1.25rem; }
+.arch { flex: 0 0 200px; width: 200px; height: 260px; background: $cherry; border-radius: 999px 999px 0 0;
+  display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.arch span { font-family: "Fraunces", Georgia, serif; font-size: 7rem; color: $cream; line-height: 1; }
+.arch img { width: 100%; height: 100%; object-fit: cover; }
+
+// pill buttons
+.pill { display: inline-block; padding: 0.5rem 1.25rem; border-radius: 999px; font-weight: 500;
+  text-decoration: none; margin: 0 0.5rem 0.5rem 0; border: 1.5px solid $espresso; color: $espresso; }
+.pill:hover { background: $espresso; color: $cream; }
+.pill.solid { background: $cherry; border-color: $cherry; color: $cream; }
+.pill.solid:hover { background: $dark-cherry; border-color: $dark-cherry; }
+
+// research areas: big serif numerals, no boxes
+.area { display: grid; grid-template-columns: 4.5rem minmax(0,1fr); gap: 1rem; padding: 1.5rem 0;
+  border-top: 1px solid $light-tan; }
+.area .num { font-family: "Fraunces", Georgia, serif; font-size: 2.6rem; line-height: 1; color: $cherry; }
+.area h3 { margin-top: 0; }
+
+// publications
+.pub { margin-bottom: 1.2rem; }
+.pub .venue { font-style: italic; }
+.me { font-weight: 600; }
+
+// dark feature band
+.band { background: $espresso; color: $cream; padding: 2rem 2rem; margin: 2.5rem 0; }
+.band .label { color: $mustard; }
+.band a { color: $mustard; }
+.band blockquote, .band p.quote { font-family: "Fraunces", Georgia, serif; font-style: italic; font-size: 1.35rem; margin: 0; border: none; padding: 0; color: $cream; }

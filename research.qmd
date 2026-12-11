@@ -1,0 +1,49 @@
+---
+title: "Research"
+---
+
+My research sits at the intersection of social psychology and social policy. I ask how social connection is built and maintained, and why it is harder to keep for some people than others.
+
+::: {.area}
+[01]{.num}
+
+::: {}
+### Social connection and social support
+How do friendships and support networks form, hold steady, or fade? I study the everyday processes that keep relationships going and the conditions under which they quietly erode.
+:::
+:::
+
+::: {.area}
+[02]{.num}
+
+::: {}
+### Life transitions and stress
+Transitions, like moving to college or losing a loved one, reshape who we see and who we can lean on. I examine how networks change during these periods and how that shapes well-being.
+:::
+:::
+
+::: {.area}
+[03]{.num}
+
+::: {}
+### Socioecology and inequality
+The places people live and the resources they hold structure their relationships. My work asks how socioeconomic status and minority status shape access to social support, for example among underrepresented students in the transition to college and among people coping with loss.
+:::
+:::
+
+::: {.area}
+[04]{.num}
+
+::: {}
+### Behavior change
+At Behavior Change for Good I contributed to megastudies testing low-cost interventions at scale, from COVID-19 vaccination reminders reaching 3.66 million people to nudges for teachers serving 3 million students.
+:::
+:::
+
+::: {.band}
+[Current project]{.label}
+
+[Erosion of social networks in the transition to college.]{.quote style="font-family:Fraunces,Georgia,serif;font-style:italic;font-size:1.35rem;display:block;margin-bottom:.5rem"}
+
+With R. M. Carey, I track how students' friendship networks are maintained or atrophy after they arrive at college, and why underrepresented minority students may face steeper losses.
+:::

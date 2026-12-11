@@ -1,0 +1,41 @@
+---
+title: "Maddy Paxson"
+pagetitle: "Maddy Paxson"
+title-block-banner: false
+page-layout: article
+format:
+  html:
+    title-block-style: none
+---
+
+::: {.hero}
+::: {.hero-text}
+[Social connection · Adversity · Behavior change]{.label}
+
+[Maddy Paxson]{.name role="heading" aria-level="1" style="display:block;font-family:'Abril Fatface',Georgia,serif;font-size:clamp(2.8rem,7vw,4.6rem);line-height:1.05;margin-bottom:.75rem"}
+
+[PhD Student in Psychology & Social Policy, Princeton University]{.role style="display:block"}
+
+[Research](research.qmd){.pill .solid} [Publications](publications.qmd){.pill} [CV](files/Paxson_CV.pdf){.pill}
+:::
+
+```{=html}
+<div class="arch" aria-hidden="true"><span>M</span></div>
+<!-- To use a headshot, replace the line above with:
+<div class="arch"><img src="images/headshot.jpg" alt="Maddy Paxson"></div> -->
+```
+:::
+
+I am a PhD student in the Joint Degree Program in Psychology and Social Policy at Princeton University, where I am a Presidential Fellow. I study how people build, keep, and lose social connection, and how that process is shaped by the places they live and the resources they have.
+
+Much of my work looks at life transitions, such as starting college or coping with a loss, when social networks are most likely to shift. I am especially interested in why those transitions erode support for some people more than others, and what that means for inequality.
+
+Before Princeton, I was a Research Coordinator at Behavior Change for Good at the Wharton School, where I worked on large field megastudies of vaccination and student achievement. I received my B.A. in Psychology with Highest Distinction and Honors from the University of Michigan.
+
+::: {.band}
+[Education]{.label}
+
+**Princeton University** · PhD, Psychology & Social Policy · 2024–present
+
+**University of Michigan** · B.A., Psychology, Highest Distinction & Honors · 2022
+:::
