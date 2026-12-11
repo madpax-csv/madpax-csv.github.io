@@ -69,3 +69,8 @@ h2, .h2 { border-bottom: none; margin-top: 2.5rem; }
 .band .label { color: $mustard; }
 .band a { color: $mustard; }
 .band blockquote, .band p.quote { font-family: "Fraunces", Georgia, serif; font-style: italic; font-size: 1.35rem; margin: 0; border: none; padding: 0; color: $cream; }
+
+// CV rows: year column + entry
+.cv-row { display: grid; grid-template-columns: 7.5rem minmax(0,1fr); gap: 1rem; padding: 0.6rem 0; }
+.cv-row .yr { color: $taupe; font-weight: 500; font-variant-numeric: tabular-nums; }
+@media (max-width: 576px) { .cv-row { grid-template-columns: 1fr; gap: 0.1rem; } }
