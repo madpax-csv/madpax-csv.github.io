@@ -134,7 +134,8 @@ April 2025, 6 Colleges Conference, New York, NY
 
 ::: {.pub}
 [Paxson, M. K.]{.me}, & Carey, R. Predicting friendship network atrophy: Maintenance and atrophy in the transition to college.\
-February 2025, Society for Personality and Social Psychology, Denver, CO
+February 2025, Society for Personality and Social Psychology, Denver, CO\
+May 2026, Princeton Broadening Relationships Conference, Princeton, NJ
 :::
 
 ::: {.pub}
@@ -147,48 +148,6 @@ June 2022, University of Michigan Annual Psychology Research Forum, Ann Arbor, M
 [Paxson, M. K.]{.me}, & Edelstein, R. Do more dominant people express more leading behaviors in romantic dyads?\
 April 2020, Annual Undergraduate Research Symposium, Ann Arbor, MI\
 March 2020, National Conference for Undergraduate Research, Virtual (canceled due to pandemic)
-:::
-
-## Research experience
-
-::: {.cv-row}
-[2019–2022]{.yr}
-
-::: {}
-**Personality, Relationships, and Hormones Lab**, University of Michigan (Prof. Robin Edelstein)
-:::
-:::
-
-::: {.cv-row}
-[2020–2022]{.yr}
-
-::: {}
-**Lee (White Allyship) Lab**, University of Michigan (Prof. Fiona Lee and Dr. Marissa Salazar)
-:::
-:::
-
-::: {.cv-row}
-[2021]{.yr}
-
-::: {}
-**Moral Psychology Research Lab**, Harvard University (Profs. Fiery Cushman and Sydney Levine)
-:::
-:::
-
-::: {.cv-row}
-[2019]{.yr}
-
-::: {}
-**The Baker Center for Children and Families**, Harvard Medical School Affiliate (Dr. Sarah Tannenbaum)
-:::
-:::
-
-::: {.cv-row}
-[2018]{.yr}
-
-::: {}
-**Social Psychology & Economic Justice Lab**, University of Michigan–Dearborn (Prof. Harmony Reppond)
-:::
 :::
 
 ## Teaching & mentorship
@@ -254,5 +213,47 @@ Podcast Co-Producer and Host, *Pre-Occupied* (Spotify and Apple Podcasts)
 
 ::: {}
 Undergraduate Representative, Faculty Senate Research Advisory Committee, University of Michigan
+:::
+:::
+
+## Research experience
+
+::: {.cv-row}
+[2019–2022]{.yr}
+
+::: {}
+**Personality, Relationships, and Hormones Lab**, University of Michigan (Prof. Robin Edelstein)
+:::
+:::
+
+::: {.cv-row}
+[2020–2022]{.yr}
+
+::: {}
+**Lee (White Allyship) Lab**, University of Michigan (Prof. Fiona Lee and Dr. Marissa Salazar)
+:::
+:::
+
+::: {.cv-row}
+[2021]{.yr}
+
+::: {}
+**Moral Psychology Research Lab**, Harvard University (Profs. Fiery Cushman and Sydney Levine)
+:::
+:::
+
+::: {.cv-row}
+[2019]{.yr}
+
+::: {}
+**The Baker Center for Children and Families**, Harvard Medical School Affiliate (Dr. Sarah Tannenbaum)
+:::
+:::
+
+::: {.cv-row}
+[2018]{.yr}
+
+::: {}
+**Social Psychology & Economic Justice Lab**, University of Michigan–Dearborn (Prof. Harmony Reppond)
 :::
 :::
