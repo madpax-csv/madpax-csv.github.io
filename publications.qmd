@@ -5,17 +5,17 @@ title: "Publications & Presentations"
 ## Peer-reviewed publications
 
 ::: {.pub}
-Duckworth, A. L., Ko, A., Milkman, K., Kay, J., Dimant, E., Gromet, D., Halpern, A., Jung, Y., [Paxson, M. K.]{.me}, … & Van den Bulte, C. Nudging teachers: A megastudy to increase math achievement among 3 million elementary school students. [Proceedings of the National Academy of Sciences.]{.venue} [doi:10.1073/pnas.2418616122](https://doi.org/10.1073/pnas.2418616122)
+Duckworth, A. L., Ko, A., Milkman, K., Kay, J., Dimant, E., Gromet, D., Halpern, A., Jung, Y., [Paxson, M. K.]{.me}, … & Van den Bulte, C. (2025). Nudging teachers: A megastudy to increase math achievement among 3 million elementary school students. [Proceedings of the National Academy of Sciences.]{.venue} [doi:10.1073/pnas.2418616122](https://doi.org/10.1073/pnas.2418616122)
 :::
 
 ::: {.pub}
-Milkman, K., Ellis, S. F., Gromet, D., Luscher, A., Mobarak, R., [Paxson, M. K.]{.me}, … & Duckworth, A. L. How do free rides and text reminders affect COVID-19 vaccinations? A 3.66-million-person megastudy. [Nature.]{.venue} [doi:10.1038/s41586-024-07591-x](https://doi.org/10.1038/s41586-024-07591-x)
+Milkman, K., Ellis, S. F., Gromet, D., Luscher, A., Mobarak, R., [Paxson, M. K.]{.me}, … & Duckworth, A. L. (2024). Megastudy shows reminders boost vaccination but adding free rides doesn’t. [Nature.]{.venue} [doi:10.1038/s41586-024-07591-x](https://doi.org/10.1038/s41586-024-07591-x)
 :::
 
-## Under review
+## Revise & resubmit
 
 ::: {.pub}
-Kuan, R., Milkman, K., Ellis, S. F., Gromet, D., Zhu, K., Jung, Y., Van den Bulte, C., Berman, R., Dimant, E., Silvera Zumaran, R., [Paxson, M. K.]{.me}, & Duckworth, A. L. Don't just prompt, suggest: Suggested plans boost planning prompt effectiveness in the field. [Journal of Consumer Research.]{.venue}
+Kuan, R., Milkman, K., Ellis, S. F., Gromet, D., Zhu, K., Jung, Y., Van den Bulte, C., Berman, R., Dimant, E., Silvera Zumaran, R., [Paxson, M. K.]{.me}, & Duckworth, A. L. Don't just prompt, suggest: Suggested plans boost planning prompt effectiveness in the field. [Journal of Consumer Research]{.venue} (revise & resubmit).
 :::
 
 ## Talks
