@@ -16,7 +16,7 @@ format:
 
 [PhD Student in Psychology & Social Policy, Princeton University]{.role style="display:block"}
 
-[Research](research.qmd){.pill .solid} [Publications](publications.qmd){.pill} [CV](files/Paxson_CV.pdf){.pill}
+[Research](research.qmd){.pill .solid} [Publications](publications.qmd){.pill} [CV](https://docs.google.com/document/d/1OM5mvu-AH913aBOQ2tgNi_iFSvzx4WRovQZ911-t4IE/export?format=pdf){.pill}
 :::
 
 ```{=html}

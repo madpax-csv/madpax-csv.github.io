@@ -2,7 +2,7 @@
 title: "Curriculum Vitae"
 ---
 
-[Download PDF](files/Paxson_CV.pdf){.pill .solid}
+[Download PDF](https://docs.google.com/document/d/1OM5mvu-AH913aBOQ2tgNi_iFSvzx4WRovQZ911-t4IE/export?format=pdf){.pill .solid}
 
 ## Education & training
 
