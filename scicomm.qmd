@@ -66,7 +66,7 @@ Science communication training through the Department of Psychology (Simply Expl
 [2022]{.label style="margin-bottom:.3rem"}
 
 ### Scientist Spotlight, University of Michigan Museum of Natural History
-I created a life-size Likert scale on the museum floor. Kids answered questions about each of the Big Five personality traits by standing on the scale, then analyzed their own "data" to see which beloved character their personality was most like.
+For Family Day at the University of Michigan Museum of Natural History, I wanted to teach children about how psychologists measure differences between people’s personalities. I created a life-size Likert scale on the museum floor. I’d read aloud questions related to the Big Five personality traits, like “I always keep my room clean,” and kids responded by standing on a spot on the scale. Then they analyzed their own “data” to see which beloved character their personality was most like.
 
 ![](images/umich-spotlight.jpg){fig-alt="Maddy at a table sharing a research activity with museum visitors, including children and parents" style="width:100%;border-radius:6px;margin-top:.5rem"}
 :::
