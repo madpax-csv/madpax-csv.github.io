@@ -111,3 +111,23 @@ a.node:hover .dot { transform: scale(1.07); }
   .node.center { grid-column: 1 / -1; width: auto; }
   .node.contact { grid-column: 1 / -1; justify-self: center; }
 }
+
+// science communication: flip tiles
+.flip-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 1.5rem; }
+.flip { perspective: 1200px; height: 440px; cursor: pointer; outline: none; }
+.flip-inner { position: relative; width: 100%; height: 100%; transition: transform .6s ease; transform-style: preserve-3d; }
+.flip.flipped .flip-inner, .flip:focus-visible .flip-inner { transform: rotateY(180deg); }
+@media (hover: hover) { .flip:hover .flip-inner { transform: rotateY(180deg); } }
+.flip-front, .flip-back { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 8px; overflow: hidden; border: 2px solid $mustard; }
+.flip-front img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.flip-front .cap { position: absolute; left: 0; right: 0; bottom: 0; padding: .9rem 1rem .8rem; background: linear-gradient(transparent, rgba(46,42,37,.85)); color: $paper; }
+.flip-front .cap .meta { display: block; font-size: .85rem; opacity: .9; }
+.flip-front .cap .t { font-family: "Newsreader", Georgia, serif; font-size: 1.3rem; font-weight: 600; line-height: 1.2; }
+.flip-front.no-photo { background: $velvet-blue; }
+.flip-front.no-photo .cap { top: 0; display: flex; flex-direction: column; justify-content: center; background: none; color: $espresso; text-align: center; }
+.flip-front.no-photo .cap .t { font-size: 1.6rem; }
+.flip-back { transform: rotateY(180deg); background: $paper; padding: 1.1rem 1.15rem; overflow-y: auto; font-size: .86rem; line-height: 1.45; }
+.flip-back .meta { color: darken($terracotta, 14%); font-size: .85rem; margin: 0 0 .25rem; }
+.flip-back h3 { font-size: 1.15rem; margin: 0 0 .5rem; line-height: 1.25; }
+@media (max-width: 900px) { .flip-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 576px) { .flip-grid { grid-template-columns: 1fr; } .flip { height: 360px; } }
