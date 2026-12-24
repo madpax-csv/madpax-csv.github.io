@@ -39,6 +39,7 @@ Acting, traveling, volleyball, making music with friends, watching football, hos
     <figure><img src="images/frenzy.jpg" alt="Frenzy app icon: a black scribbled cat on pink" loading="lazy"><figcaption><a href="https://apps.apple.com/us/app/frenzy-friends-only/id6753807741">Frenzy</a>, the app that my friends from Philly wanted me to download to keep in touch.</figcaption></figure>
     <figure><img src="images/feld-1981.jpg" alt="Title card for The Focused Organization of Social Ties by Scott L. Feld" loading="lazy"><figcaption><a href="https://doi.org/10.1086/227352">“The Focused Organization of Social Ties”</a> by Scott L. Feld (1981)</figcaption></figure>
     <figure><img src="images/leaving-the-island.jpg" alt="Title card: The relocation of Isle de Jean Charles" loading="lazy"><figcaption>The gut-wrenching stories from <a href="https://publicintegrity.org/environment/harms-way/leaving-isle-de-jean-charles-climate-relocation/">Isle de Jean Charles</a> as they relocate under threat of climate change.</figcaption></figure>
+    <figure><img src="images/bleachers-mcpdc.jpg" alt="Single cover for Merry Christmas, Please Don't Call by Bleachers" loading="lazy"><figcaption><a href="https://open.spotify.com/search/Merry%20Christmas%2C%20Please%20Don%27t%20Call%20Bleachers">“Merry Christmas, Please Don’t Call”</a> by Bleachers</figcaption></figure>
   </div>
   <button class="cs-btn next" aria-label="Next">&#8250;</button>
 </div>
