@@ -22,9 +22,11 @@ These changes may differ in valence, size, and impact by social class and status
 :::
 
 ::: {.band}
-[Education]{.label}
+[Background]{.label}
 
 **Princeton University** · PhD, Psychology & Social Policy · 2024–present
+
+**Behavior Change for Good Initiative, The Wharton School at Penn** · Research Coordinator · 2022–2024
 
 **University of Michigan** · B.A., Psychology, Highest Distinction & Honors · 2022
 :::
