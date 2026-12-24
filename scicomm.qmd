@@ -2,7 +2,9 @@
 title: "Science Communication"
 ---
 
-Sharing research on relationships with the people living them. *Tap a tile to flip it.*
+I'm always looking for opportunities to share social psychology with the public. Please [reach out](mailto:madpax@princeton.edu) if you'd like me to speak with your school, library, or community group.
+
+*Tap a tile to flip it.*
 
 ```{=html}
 <div class="flip-grid column-page">
