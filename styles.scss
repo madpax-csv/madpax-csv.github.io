@@ -162,3 +162,9 @@ a.node:hover .dot { transform: scale(1.07); }
 .meme-collage .m3 { transform: rotate(-2deg); z-index: 1; }
 .meme-collage img:hover { transform: rotate(0) scale(1.06); z-index: 3; }
 @media (max-width: 576px) { .meme-collage img { width: 80%; margin: .5rem 0 !important; } }
+
+.inspo-strip figure { flex: 0 0 230px; margin: 0; scroll-snap-align: start; }
+.inspo-strip figure img { height: 300px; width: 100%; object-fit: cover; object-position: center top; border-radius: 6px; border: 2px solid $mustard; display: block; }
+.inspo-strip figcaption { font-size: .9rem; line-height: 1.4; margin-top: .55rem; color: $espresso; }
+.inspo-strip .cs-btn { top: 150px; }
+@media (max-width: 576px) { .inspo-strip figure { flex-basis: 70%; } .inspo-strip figure img { height: 260px; } }

@@ -4,43 +4,20 @@ title: "For Fun"
 
 ## Inspiring me right now
 
-::: {.inspo .tiles}
-::: {.inspo-item}
-![](images/executrix.jpg){fig-alt="Cover of Executrix by Brittany Perham"}
-
-[*Executrix*](https://bookshop.org/p/books/executrix-brittany-perham/bb1424b146042541), a memoir by Brittany Perham (2026)
-:::
-
-::: {.inspo-item}
-![](images/dia-sculpture.jpg){fig-alt="Blood/Sweat/Tears by Alison Saar: a teal figure covering its face, studded with dark teardrops"}
-
-[*Blood/Sweat/Tears*](https://dia.org/collection/bloodsweattears-100978) by Alison Saar (2005), on view at the Detroit Institute of Arts
-:::
-
-::: {.inspo-item}
-![](images/glass-menagerie-cover.jpg){fig-alt="Cover of The Glass Menagerie by Tennessee Williams"}
-
-[*The Glass Menagerie*](https://www.dailyprincetonian.com/article/2026/10/princeton-prospect-arts-theater-student-tennessee-williams) by Tennessee Williams
-:::
-
-::: {.inspo-item}
-![](images/frenzy.jpg){fig-alt="Frenzy app icon: a black scribbled cat on pink"}
-
-[Frenzy](https://apps.apple.com/us/app/frenzy-friends-only/id6753807741), an app for staying in touch with friends
-:::
-
-::: {.inspo-item}
-![](images/feld-1981.jpg){fig-alt="Title page of The Focused Organization of Social Ties by Scott L. Feld"}
-
-["The Focused Organization of Social Ties"](https://doi.org/10.1086/227352) by Scott L. Feld (1981)
-:::
-
-::: {.inspo-item}
-![](images/leaving-the-island.jpg){fig-alt="Headline card: Leaving the island: The messy, contentious reality of climate relocation"}
-
-["Leaving the island: The messy, contentious reality of climate relocation"](https://publicintegrity.org/environment/harms-way/leaving-isle-de-jean-charles-climate-relocation/) by Olga Loginova and Zak Cassel, Center for Public Integrity (2022)
-:::
-:::
+```{=html}
+<div class="carousel-strip inspo-strip column-page">
+  <button class="cs-btn prev" aria-label="Previous">&#8249;</button>
+  <div class="cs-track" tabindex="0" aria-label="Things inspiring me right now">
+    <figure><img src="images/executrix.jpg" alt="Cover of Executrix by Brittany Perham" loading="lazy"><figcaption><a href="https://bookshop.org/p/books/executrix-brittany-perham/bb1424b146042541"><em>Executrix</em></a>, a memoir by Brittany Perham (2026)</figcaption></figure>
+    <figure><img src="images/dia-sculpture.jpg" alt="Blood/Sweat/Tears by Alison Saar: a teal figure covering its face, studded with dark teardrops" loading="lazy"><figcaption><a href="https://dia.org/collection/bloodsweattears-100978"><em>Blood/Sweat/Tears</em></a> by Alison Saar (2005), on view at the Detroit Institute of Arts</figcaption></figure>
+    <figure><img src="images/glass-menagerie-cover.jpg" alt="Cover of The Glass Menagerie by Tennessee Williams" loading="lazy"><figcaption><a href="https://www.dailyprincetonian.com/article/2026/10/princeton-prospect-arts-theater-student-tennessee-williams"><em>The Glass Menagerie</em></a> by Tennessee Williams</figcaption></figure>
+    <figure><img src="images/frenzy.jpg" alt="Frenzy app icon: a black scribbled cat on pink" loading="lazy"><figcaption><a href="https://apps.apple.com/us/app/frenzy-friends-only/id6753807741">Frenzy</a>, an app for staying in touch with friends</figcaption></figure>
+    <figure><img src="images/feld-1981.jpg" alt="Title card for The Focused Organization of Social Ties by Scott L. Feld" loading="lazy"><figcaption><a href="https://doi.org/10.1086/227352">“The Focused Organization of Social Ties”</a> by Scott L. Feld (1981)</figcaption></figure>
+    <figure><img src="images/leaving-the-island.jpg" alt="Title card: The relocation of Isle de Jean Charles" loading="lazy"><figcaption><a href="https://publicintegrity.org/environment/harms-way/leaving-isle-de-jean-charles-climate-relocation/">The relocation of Isle de Jean Charles</a>, reported by Olga Loginova and Zak Cassel, Center for Public Integrity (2022)</figcaption></figure>
+  </div>
+  <button class="cs-btn next" aria-label="Next">&#8250;</button>
+</div>
+```
 
 ## Off the clock
 
