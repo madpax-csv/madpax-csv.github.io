@@ -28,6 +28,12 @@ title: "For Fun"
 
 [Frenzy](https://apps.apple.com/us/app/frenzy-friends-only/id6753807741), an app for staying in touch with friends
 :::
+
+::: {.inspo-item}
+![](images/feld-1981.jpg){fig-alt="Title page of The Focused Organization of Social Ties by Scott L. Feld"}
+
+["The Focused Organization of Social Ties"](https://doi.org/10.1086/227352) by Scott L. Feld (1981)
+:::
 :::
 
 ## Off the clock
