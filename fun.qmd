@@ -1,0 +1,27 @@
+---
+title: "For Fun"
+---
+
+## What's inspiring me right now
+
+::: {.area}
+[Reading]{.label style="margin-bottom:.3rem"}
+
+*Your current book(s) here.*
+:::
+
+::: {.area}
+[Listening to]{.label style="margin-bottom:.3rem"}
+
+*A podcast, album, or song here.*
+:::
+
+::: {.area}
+[Watching]{.label style="margin-bottom:.3rem"}
+
+*A show or film here.*
+:::
+
+## Off the clock
+
+*What you do in your free time, with a photo or two.*
