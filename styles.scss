@@ -19,7 +19,7 @@ $footer-fg: $taupe;
 $border-color: $light-tan;
 $font-family-sans-serif: "DM Sans", Arial, sans-serif;
 $headings-font-family: "Fraunces", Georgia, serif;
-$headings-font-weight: 600;
+$headings-font-weight: 750;
 $font-size-root: 17px;
 $line-height-base: 1.6;
 
@@ -27,7 +27,7 @@ $line-height-base: 1.6;
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..800,100,1;1,9..144,400..800,100,1&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&display=swap');
 
 .navbar { border-bottom: 2px solid $mustard; }
-.navbar-brand, .navbar-title { font-family: "Fraunces", Georgia, serif; font-weight: 600; }
+.navbar-brand, .navbar-title { font-family: "Fraunces", Georgia, serif; font-weight: 750; }
 .nav-footer { border-top: 2px solid $mustard; }
 h2, .h2 { border-bottom: none; margin-top: 2.5rem; }
 .quarto-title .title { font-family: "Fraunces", Georgia, serif; }
@@ -95,7 +95,7 @@ h2, .h2 { border-bottom: none; margin-top: 2.5rem; }
 .node { position: absolute; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center;
   text-decoration: none; color: $espresso; }
 .dot { width: clamp(100px, 15vw, 150px); aspect-ratio: 1; border-radius: 50%; display: flex; align-items: center; justify-content: center;
-  text-align: center; font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: clamp(1rem, 1.9vw, 1.3rem); line-height: 1.15;
+  text-align: center; font-family: "Fraunces", Georgia, serif; font-weight: 750; font-size: clamp(1rem, 1.9vw, 1.3rem); line-height: 1.15;
   padding: .5rem; box-shadow: 0 0 0 6px $cream; transition: transform .2s ease; }
 .dot.c1 { background: $terracotta; color: $paper; }
 .dot.c2 { background: $mustard; color: $espresso; }
@@ -124,7 +124,7 @@ a.node:hover .dot { transform: scale(1.07); }
 .flip-front img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .flip-front .cap { position: absolute; left: 0; right: 0; bottom: 0; padding: .9rem 1rem .8rem; background: linear-gradient(transparent, rgba(46,42,37,.85)); color: $paper; }
 .flip-front .cap .meta { display: block; font-size: .85rem; opacity: .9; }
-.flip-front .cap .t { font-family: "Fraunces", Georgia, serif; font-size: 1.3rem; font-weight: 600; line-height: 1.2; }
+.flip-front .cap .t { font-family: "Fraunces", Georgia, serif; font-size: 1.3rem; font-weight: 750; line-height: 1.2; }
 .flip-front.no-photo { background: $velvet-blue; }
 .flip-front.no-photo .cap { top: 0; display: flex; flex-direction: column; justify-content: center; background: none; color: $espresso; text-align: center; }
 .flip-front.no-photo .cap .t { font-size: 1.6rem; }
@@ -171,3 +171,5 @@ a.node:hover .dot { transform: scale(1.07); }
 .inspo-strip figcaption { font-size: 1.05rem; line-height: 1.55; color: $espresso; }
 .inspo-strip .cs-btn { top: 50%; }
 @media (max-width: 700px) { .inspo-strip figure { flex-basis: 85%; flex-direction: column; align-items: flex-start; } .inspo-strip figure img { height: 240px; max-width: 100%; } }
+
+h1, h2, h3, h4, .quarto-title .title { font-family: "Fraunces", Georgia, serif; font-weight: 750; letter-spacing: -.01em; }
