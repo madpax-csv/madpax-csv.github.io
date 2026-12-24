@@ -19,7 +19,9 @@ We followed a cohort of incoming college students over 2 years to understand los
 
 ::: {.area}
 ### Who gets support after a loss?
-Losing a loved one is one of the most disruptive life changes people navigate. It disrupts emotional, practical, and financial patterns of support, both through the absence of an important person and through new demands. We often think about the emotional toll of loss, but less about the practical and financial challenges that come with it. With Professor Carey and thesis student Yuka Childers, I collected interviews and surveys from people who recently lost a spouse, child, sibling, or parent, to understand how income shapes these challenges and the support people receive to meet them.
+[In progress]{.label style="margin-bottom:.4rem"}
+
+We collected 20 hours of interviews and over 250 surveys from people who had recently lost a spouse, child, sibling, or parent to understand the emotional, practical, and financial challenges of loss, and the support people receive to meet them. We found that, after a loss, people who are closer to poverty experience the same *emotional* needs as those who are further from poverty, but greater practical and financial needs. Additionally, those who are closer to poverty receive less practical, financial, *and* emotional support than those who are further from poverty. Together, these disparities explain the well-established pattern that those who are poorer experience worse outcomes after loss.
 :::
 
 ::: {.area}
