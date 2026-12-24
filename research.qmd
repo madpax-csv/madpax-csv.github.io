@@ -12,20 +12,22 @@ These changes may differ in valence, size, and impact by social class and status
 
 ::: {.area}
 ### What happens to friendships from home when students leave for college?
-[In prep]{.label style="margin-bottom:.4rem"}
+[In prep with Dr. Rebecca Carey]{.label style="margin-bottom:.4rem"}
 
 We followed a cohort of incoming college students over 2 years to understand loss of connection to friends from home, its relationship with well-being, and the contextual, relational, and personal factors that predict it. We found that students lose connection to friends from home over time, and that connection to these home friends predicts well-being, even once accounting for connection on campus. Notably, being an underrepresented racial minority student was one of the strongest predictors of losing connection to friendships from home.
 :::
 
 ::: {.area}
 ### Who gets support after a loss?
-[In progress]{.label style="margin-bottom:.4rem"}
+[In prep with Yuka Childers and Dr. Rebecca Carey]{.label style="margin-bottom:.4rem"}
 
 We collected 20 hours of interviews and over 250 surveys from people who had recently lost a spouse, child, sibling, or parent to understand the emotional, practical, and financial challenges of loss, and the support people receive to meet them. We found that, after a loss, people who are closer to poverty experience the same *emotional* needs as those who are further from poverty, but greater practical and financial needs. Additionally, those who are closer to poverty receive less practical, financial, *and* emotional support than those who are further from poverty. Together, these disparities help explain the well-established pattern that those who are poorer experience worse outcomes after loss.
 :::
 
 ::: {.area}
 ### What happens to a relationship when the structure holding it disappears?
+[Under advising from Drs. Rebecca Carey, Anuj Shah, and Betsy Levy Paluck]{.label style="margin-bottom:.4rem"}
+
 I call a highly valued relationship that is no longer embedded in the structures of everyday life *unmoored*. Like a ship cast off from its moorings, it has lost what once held it steady and risks drifting in closeness, support, and interaction. This line of work will ask when unmoored relationships drift, which behaviors keep them close, and what the barriers are to following through on those behaviors.
 :::
 
