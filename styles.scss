@@ -2,7 +2,7 @@
 // Maddy — Frescoed library palette (parchment, travertine, deep green, terracotta, gold)
 $cream: #F4ECDC; $paper: #FAF5EA; $sand: #E9E0CD; $espresso: #2E2A25;
 $warm-brown: #5E5244; $taupe: #75685A; $light-tan: #CDB98A; $light-sand: #E3D9C4;
-$cherry: #2F5743; $dark-cherry: #1F3D2F; $mustard: #C9A24E; $velvet-blue: #7E9A97;
+$cherry: #2F5743; $dark-cherry: #1F3D2F; $mustard: #C9A24E; $velvet-blue: #A7BFBB;
 $terracotta: #C4826A;
 
 $body-bg: $cream;
@@ -54,7 +54,7 @@ h2, .h2 { border-bottom: none; margin-top: 2.5rem; }
 .pill.solid:hover { background: $dark-cherry; border-color: $dark-cherry; }
 
 // research areas
-.area { padding: 1.25rem 0; border-top: 1px solid $light-tan; }
+.area { padding: 1.25rem 0; border-top: 1px solid $velvet-blue; }
 .area h3 { margin-top: 0; }
 
 // publications
@@ -63,10 +63,10 @@ h2, .h2 { border-bottom: none; margin-top: 2.5rem; }
 .me { font-weight: 600; }
 
 // dark feature band
-.band { background: $cherry; color: $cream; padding: 2rem 2rem; margin: 2.5rem 0; }
-.band .label { color: $mustard; }
-.band a { color: $mustard; }
-.band blockquote, .band p.quote { font-family: "Newsreader", Georgia, serif; font-style: italic; font-size: 1.35rem; margin: 0; border: none; padding: 0; color: $cream; }
+.band { background: $velvet-blue; color: $espresso; padding: 2rem 2rem; margin: 2.5rem 0; }
+.band .label { color: $cherry; }
+.band a { color: $cherry; }
+.band blockquote, .band p.quote { font-family: "Newsreader", Georgia, serif; font-style: italic; font-size: 1.35rem; margin: 0; border: none; padding: 0; color: $espresso; }
 
 // CV rows: year column + entry
 .cv-row { display: grid; grid-template-columns: 7.5rem minmax(0,1fr); gap: 1rem; padding: 0.6rem 0; }
