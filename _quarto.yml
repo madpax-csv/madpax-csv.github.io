@@ -13,7 +13,7 @@ website:
       - href: research.qmd
         text: Research
       - href: scicomm.qmd
-        text: Science Communication
+        text: Teaching & Outreach
       - href: publications.qmd
         text: Publications
       - href: cv.qmd
