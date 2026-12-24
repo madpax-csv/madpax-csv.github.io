@@ -1,0 +1,41 @@
+---
+title: "For Fun"
+---
+
+## What's inspiring me right now
+
+::: {.inspo}
+::: {.inspo-item}
+![](images/executrix.jpg){fig-alt="Cover of Executrix by Brittany Perham"}
+
+[*Executrix*](https://bookshop.org/p/books/executrix-brittany-perham/bb1424b146042541), a memoir by Brittany Perham (2026)
+:::
+
+::: {.inspo-item}
+![](images/dia-sculpture.jpg){fig-alt="Blood/Sweat/Tears by Alison Saar: a teal figure covering its face, studded with dark teardrops"}
+
+[*Blood/Sweat/Tears*](https://dia.org/collection/bloodsweattears-100978) by Alison Saar (2005), on view at the Detroit Institute of Arts
+:::
+:::
+
+## Off the clock
+
+::: {.area}
+[Drama]{.label style="margin-bottom:.3rem"}
+
+I love acting because, like the social sciences, it challenges you to walk around in someone else's skin. My most recent role was Amanda in [*The Glass Menagerie*](https://www.dailyprincetonian.com/article/2026/10/princeton-prospect-arts-theater-student-tennessee-williams).
+
+::: {.inspo .wide}
+::: {.inspo-item}
+![](images/glass-menagerie.jpg){fig-alt="Maddy as Amanda in The Glass Menagerie, in a yellow dress beside a scene partner holding daffodils"}
+
+*The Glass Menagerie*
+:::
+
+::: {.inspo-item}
+![](images/all-my-sons.jpg){fig-alt="Maddy in a red dress in a scene from All My Sons"}
+
+*All My Sons*
+:::
+:::
+:::

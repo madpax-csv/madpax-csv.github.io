@@ -2,22 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://madpax-csv.github.io/scicomm.html</loc>
-    <lastmod>2026-12-24T19:29:20.797Z</lastmod>
+    <lastmod>2026-12-24T19:29:25.713Z</lastmod>
   </url>
   <url>
-    <loc>https://madpax-csv.github.io/about.html</loc>
-    <lastmod>2026-12-24T19:15:39.605Z</lastmod>
-  </url>
-  <url>
-    <loc>https://madpax-csv.github.io/cv.html</loc>
-    <lastmod>2026-12-11T18:21:57.063Z</lastmod>
+    <loc>https://madpax-csv.github.io/index.html</loc>
+    <lastmod>2026-12-24T19:29:25.713Z</lastmod>
   </url>
   <url>
     <loc>https://madpax-csv.github.io/research.html</loc>
     <lastmod>2026-12-24T18:59:02.132Z</lastmod>
   </url>
   <url>
-    <loc>https://madpax-csv.github.io/index.html</loc>
-    <lastmod>2026-12-24T19:29:20.797Z</lastmod>
+    <loc>https://madpax-csv.github.io/cv.html</loc>
+    <lastmod>2026-12-11T18:21:57.063Z</lastmod>
+  </url>
+  <url>
+    <loc>https://madpax-csv.github.io/about.html</loc>
+    <lastmod>2026-12-24T19:15:39.605Z</lastmod>
+  </url>
+  <url>
+    <loc>https://madpax-csv.github.io/fun.html</loc>
+    <lastmod>2026-12-24T19:33:40.498Z</lastmod>
   </url>
 </urlset>
