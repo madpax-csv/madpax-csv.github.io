@@ -2,9 +2,9 @@
 title: "For Fun"
 ---
 
-## Can't stop thinking about...
+## Currently obsessed with...
 
-::: {.inspo}
+::: {.inspo .three}
 ::: {.inspo-item}
 ![](images/executrix.jpg){fig-alt="Cover of Executrix by Brittany Perham"}
 
@@ -15,6 +15,12 @@ title: "For Fun"
 ![](images/dia-sculpture.jpg){fig-alt="Blood/Sweat/Tears by Alison Saar: a teal figure covering its face, studded with dark teardrops"}
 
 [*Blood/Sweat/Tears*](https://dia.org/collection/bloodsweattears-100978) by Alison Saar (2005), on view at the Detroit Institute of Arts
+:::
+
+::: {.inspo-item}
+![](images/glass-menagerie-cover.jpg){fig-alt="Cover of The Glass Menagerie by Tennessee Williams"}
+
+[*The Glass Menagerie*](https://www.dailyprincetonian.com/article/2026/10/princeton-prospect-arts-theater-student-tennessee-williams) by Tennessee Williams
 :::
 :::
 
