@@ -1,8 +1,0 @@
----
-title: "Contact"
----
-
-**Mailing address**\
-Department of Psychology\
-Princeton University\
-Princeton, NJ 08544
