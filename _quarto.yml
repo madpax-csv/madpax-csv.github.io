@@ -23,7 +23,7 @@ website:
       - href: contact.qmd
         text: Contact
   page-footer:
-    center: "© 2026 Maddy Paxson · Built with [Quarto](https://quarto.org)"
+    center: "© 2026 Maddy Paxson · [ARC Lab](https://arc.princeton.edu), Princeton University · Built with [Quarto](https://quarto.org)"
 
 format:
   html:
