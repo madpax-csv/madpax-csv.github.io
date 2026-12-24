@@ -19,7 +19,7 @@ website:
       - href: cv.qmd
         text: CV
       - href: fun.qmd
-        text: For Fun
+        text: Curiosities
       - href: contact.qmd
         text: Contact
   page-footer:

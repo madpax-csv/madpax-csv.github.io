@@ -30,7 +30,7 @@ format:
 
   <a class="node" data-id="about" data-x="150" data-y="150" href="about.html" style="left:15.0%;top:21.4%"><div class="dot c1">About me</div></a>
   <a class="node" data-id="research" data-x="500" data-y="90" href="research.html" style="left:50.0%;top:12.9%"><div class="dot c2">Research</div></a>
-  <a class="node" data-id="fun" data-x="850" data-y="150" href="fun.html" style="left:85.0%;top:21.4%"><div class="dot c5">For Fun</div></a>
+  <a class="node" data-id="fun" data-x="850" data-y="150" href="fun.html" style="left:85.0%;top:21.4%"><div class="dot c5">Curiosities</div></a>
   <a class="node" data-id="sci" data-x="150" data-y="550" href="scicomm.html" style="left:15.0%;top:78.6%"><div class="dot c3">Science outreach</div></a>
   <a class="node" data-id="contact" data-x="500" data-y="610" href="contact.html" style="left:50.0%;top:87.1%"><div class="dot c6">Contact</div></a>
   <a class="node" data-id="cv" data-x="850" data-y="550" href="cv.html" style="left:85.0%;top:78.6%"><div class="dot c4">CV</div></a>
