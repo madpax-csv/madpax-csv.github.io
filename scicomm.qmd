@@ -72,7 +72,7 @@ Science communication training through the Department of Psychology (Simply Expl
 [2018–2021 · Co-producer and host]{.label style="margin-bottom:.3rem"}
 
 ### *Pre-Occupied* podcast
-A podcast for undergraduates interested in psychology. Available on Spotify and Apple Podcasts.
+A podcast for undergraduates interested in psychology. Available on [Spotify](https://open.spotify.com/show/3hY0XtuQIa8lSHqGNBqIY3) and Apple Podcasts.
 
-![](images/preoccupied.jpg){fig-alt="Pre-Occupied podcast cover art" style="width:220px;border-radius:6px;margin-top:.5rem"}
+[![](images/preoccupied.jpg){fig-alt="Pre-Occupied podcast cover art" style="width:220px;border-radius:6px;margin-top:.5rem"}](https://open.spotify.com/show/3hY0XtuQIa8lSHqGNBqIY3)
 :::
