@@ -71,3 +71,7 @@ h2, .h2 { border-bottom: none; margin-top: 2.5rem; }
 .cv-row { display: grid; grid-template-columns: 7.5rem minmax(0,1fr); gap: 1rem; padding: 0.6rem 0; }
 .cv-row .yr { color: $taupe; font-weight: 500; font-variant-numeric: tabular-nums; }
 @media (max-width: 576px) { .cv-row { grid-template-columns: 1fr; gap: 0.1rem; } }
+
+// research lead question
+.lead-question { font-family: "Newsreader", Georgia, serif; font-size: clamp(1.5rem, 3.2vw, 2.1rem); line-height: 1.25;
+  color: $espresso; margin: 0.5rem 0 1.75rem; padding-left: 1.25rem; border-left: 4px solid $cherry; }
