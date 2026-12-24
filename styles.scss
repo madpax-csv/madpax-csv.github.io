@@ -101,10 +101,13 @@ h2, .h2 { border-bottom: none; margin-top: 2.5rem; }
 .dot.c2 { background: $mustard; color: $espresso; }
 .dot.c3 { background: $velvet-blue; color: $espresso; font-size: clamp(.85rem, 1.5vw, 1.05rem); }
 .dot.c4 { background: $light-tan; color: $espresso; }
+.node.contact { background: $cream; padding: .6rem .9rem; border-left: 3px solid $mustard; text-align: left; align-items: flex-start; font-size: .95rem; line-height: 1.5; }
+.node.contact .label { margin-bottom: .1rem; }
 a.node:hover .dot { transform: scale(1.07); }
 @media (max-width: 640px) {
   .net { aspect-ratio: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
   .net-lines { display: none; }
   .node { position: static; transform: none; }
   .node.center { grid-column: 1 / -1; width: auto; }
+  .node.contact { grid-column: 1 / -1; justify-self: center; }
 }

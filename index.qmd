@@ -16,6 +16,7 @@ format:
     <line data-a="c" data-b="cv" x1="500" y1="310" x2="860" y2="510" class="tie"/>
     <line data-a="about" data-b="sci" x1="140" y1="110" x2="140" y2="510" class="tie weak"/>
     <line data-a="research" data-b="cv" x1="860" y1="110" x2="860" y2="510" class="tie weak"/>
+    <line data-a="cv" data-b="contact" x1="860" y1="510" x2="640" y2="565" class="tie weak"/>
   </svg>
 
   <div class="node center" style="left:50%;top:50%">
@@ -28,6 +29,11 @@ format:
   <a class="node" data-id="research" data-x="860" data-y="110" href="research.html" style="left:86%;top:17.7%"><div class="dot c2">Research</div></a>
   <a class="node" data-id="sci" data-x="140" data-y="510" href="scicomm.html" style="left:14%;top:82.3%"><div class="dot c3">Science communication</div></a>
   <a class="node" data-id="cv" data-x="860" data-y="510" href="cv.html" style="left:86%;top:82.3%"><div class="dot c4">CV</div></a>
+  <div class="node contact" data-id="contact" data-x="640" data-y="565" style="left:64%;top:91.1%">
+    <span class="label">Get in touch</span>
+    <a href="mailto:madpax@princeton.edu">madpax@princeton.edu</a>
+    <span class="socials"><a href="https://bsky.app/profile/madpax.bsky.social">Bluesky</a> · <a href="https://x.com/itsmadpax">X / Twitter</a></span>
+  </div>
 </div>
 
 <script>
@@ -36,7 +42,7 @@ format:
   var mq=window.matchMedia('(max-width: 640px)'), still=window.matchMedia('(prefers-reduced-motion: reduce)');
   var nodes={}, lines=[].slice.call(net.querySelectorAll('line[data-a]'));
   nodes.c={x:500,y:310,ox:0,oy:0,tx:0,ty:0,el:null};
-  [].forEach.call(net.querySelectorAll('a.node[data-id]'),function(el){
+  [].forEach.call(net.querySelectorAll('.node[data-id]'),function(el){
     nodes[el.dataset.id]={x:+el.dataset.x,y:+el.dataset.y,ox:0,oy:0,tx:0,ty:0,el:el};
   });
   var PUSH=14, running=false;
