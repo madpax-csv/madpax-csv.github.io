@@ -12,21 +12,21 @@ A public talk on *Socioeconomic Status and Support after Loss*, sharing what our
 :::
 
 ::: {.area}
-[2026 · Volunteer]{.label style="margin-bottom:.3rem"}
+[2026]{.label style="margin-bottom:.3rem"}
 
 ### Spring into Science, Princeton University
 A science communication event for school-aged students and families.
 :::
 
 ::: {.area}
-[2025 · Participant]{.label style="margin-bottom:.3rem"}
+[2025]{.label style="margin-bottom:.3rem"}
 
 ### Simply Explained and LabTales Workshops, Princeton University
 Science communication training through the Department of Psychology (Simply Explained) and the Council on Science and Technology (LabTales).
 :::
 
 ::: {.area}
-[2022 · Featured scientist]{.label style="margin-bottom:.3rem"}
+[2022]{.label style="margin-bottom:.3rem"}
 
 ### Scientist Spotlight, University of Michigan Museum of Natural History
 :::
