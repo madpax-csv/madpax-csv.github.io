@@ -14,7 +14,7 @@ These changes may differ in valence, size, and impact by social class and status
 ### What happens to friendships from home when students leave for college?
 [In prep]{.label style="margin-bottom:.4rem"}
 
-Following a cohort of incoming college students over two years, we examined loss of connection to friends from home, its relationship with well-being, and the contextual, relational, and personal factors that predict it. Across both studies, connection to home friends was greater among students who were more satisfied with life on campus. Friendships that were longer-lasting and less stressful were less likely to lose connection over time. Notably, being an underrepresented racial minority student was one of the strongest predictors of losing connection to friendships from home.
+Following a cohort of incoming college students over two years, we examined loss of connection to friends from home, its relationship with well-being, and the contextual, relational, and personal factors that predict it. Connection to home friends was greater among students who were more satisfied with life on campus. Friendships that were longer-lasting and less stressful were less likely to lose connection over time. Notably, being an underrepresented racial minority student was one of the strongest predictors of losing connection to friendships from home.
 :::
 
 ::: {.area}
