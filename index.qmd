@@ -1,5 +1,4 @@
 ---
-title: "Maddy Paxson"
 pagetitle: "Maddy Paxson"
 title-block-banner: false
 page-layout: article
@@ -20,9 +19,7 @@ format:
 :::
 
 ```{=html}
-<div class="arch" aria-hidden="true"><span>M</span></div>
-<!-- To use a headshot, replace the line above with:
-<div class="arch"><img src="images/headshot.jpg" alt="Maddy Paxson"></div> -->
+<div class="arch"><img src="images/headshot.jpg" alt="Maddy Paxson"></div>
 ```
 :::
 
