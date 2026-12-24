@@ -1,0 +1,32 @@
+---
+title: "Teaching"
+---
+
+::: {.area}
+[2026 · Guest lecturer]{.label style="margin-bottom:.3rem"}
+
+### Introduction to Social Psychology, Princeton University
+A guest lecture on behavior change and intervention science for Prof. Diana Tamir's course (PSYCH 252).
+
+![](images/teaching.jpg){fig-alt="Maddy standing beneath a slide reading Social psychology in the wild: Intervention Science" style="width:60%;border-radius:6px;margin-top:.75rem"}
+:::
+
+::: {.area}
+[2026 · Teaching assistant]{.label style="margin-bottom:.3rem"}
+
+### Introduction to Social Psychology, Princeton University
+:::
+
+::: {.area}
+[2021–2022 · Peer instructor]{.label style="margin-bottom:.3rem"}
+
+### Undergraduate Research for Transfer Students, University of Michigan
+U.R.O.P. Changing Gears Transfers.
+:::
+
+::: {.area}
+[2021–2022 · Course development assistant]{.label style="margin-bottom:.3rem"}
+
+### Advanced Computational Social Sciences, University of Michigan
+Quantitative Methods in the Social Sciences.
+:::
