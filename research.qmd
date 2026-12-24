@@ -6,21 +6,21 @@ title: "Research"
 If our relationships are held within social structures, like classrooms, offices, neighborhoods, and families, what happens when those structures change?
 :::
 
-Many of our closest ties are anchored in shared settings. Those settings do much of the work of a relationship for us: they bring us into contact without planning, give us shared people and reference points, and make it the default that we will keep seeing each other. My research follows what happens to relationships when that support falls away, and who is most likely to lose connection as a result.
+Many of our closest ties are anchored in shared settings. Those settings do much of the work of a relationship for us: they bring us into contact without planning, give us shared people and reference points, and make it the default that we will keep seeing each other. My work investigates how inequality shapes the ways people interact with and rely on their social connections, especially at critical moments when typical patterns of reliance are disrupted. Inequality can make the stressors of these moments worse while limiting access to the support that might otherwise buffer them.
 
 ::: {.area}
 ### What happens to friendships from home when students leave for college?
-Starting college pulls students out of the schools, neighborhoods, and families that held their friendships together. With R. M. Carey, I track which ties are maintained and which atrophy during the transition to college, and why underrepresented minority students may face steeper losses.
+The transition to college is a period of significant upheaval as students adjust to new people, routines, and expectations. When we study how people adapt to change, we often focus on the new context. But students are also navigating changes to the relationships they leave behind. For Black and Latine students at predominantly White institutions, friendships from home may be especially important, and could either ease or add to the challenges of the transition. Using a two-year longitudinal study, Professor R. M. Carey and I track students' home friendships before, throughout, and after the move to college.
 :::
 
 ::: {.area}
 ### Who gets support after a loss?
-Losing a loved one can reshape a person's whole social world. I study how socioeconomic status shapes the support people receive after a loss, and who is more likely to be left without it.
+Losing a loved one is one of the most disruptive life changes people navigate. It disrupts emotional, practical, and financial patterns of support, both through the absence of an important person and through new demands. We often think about the emotional toll of loss, but less about the practical and financial challenges that come with it. With Professor Carey and thesis student Yuka Childers, I collected interviews and surveys from people who recently lost a spouse, child, sibling, or parent, to understand how income shapes these challenges and the support people receive to meet them.
 :::
 
 ::: {.area}
 ### What happens to a relationship when the structure holding it disappears?
-Some relationships are moored: a workplace, school, neighborhood, or household keeps them going through routine contact, shared people, and the expectation of seeing each other again. When that structure changes, through a job change, a move, or graduation, the tie becomes unmoored and has to be renegotiated or it drifts. I am developing a theory of moored and unmoored relationships to explain when ties survive these changes.
+Some relationships are moored: a workplace, school, neighborhood, or household keeps them going through routine contact, shared people, and the expectation of seeing each other again. When that structure changes, through a job change, a move, or graduation, the tie becomes unmoored and has to be renegotiated or it drifts. I am developing a theory of moored and unmoored relationships to explain when ties survive these changes, and why inequality may make some people more likely to lose them.
 :::
 
 ## Previous work
