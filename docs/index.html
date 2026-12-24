@@ -135,12 +135,12 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="net" aria-label="Site map drawn as Maddy's social network">
   <svg class="net-lines" viewbox="0 0 1000 620" preserveaspectratio="none" aria-hidden="true">
-    <line x1="500" y1="310" x2="140" y2="110" class="tie close"></line>
-    <line x1="500" y1="310" x2="860" y2="110" class="tie close"></line>
-    <line x1="500" y1="310" x2="140" y2="510" class="tie"></line>
-    <line x1="500" y1="310" x2="860" y2="510" class="tie"></line>
-    <line x1="140" y1="110" x2="140" y2="510" class="tie weak"></line>
-    <line x1="860" y1="110" x2="860" y2="510" class="tie weak"></line>
+    <line data-a="c" data-b="about" x1="500" y1="310" x2="140" y2="110" class="tie close"></line>
+    <line data-a="c" data-b="research" x1="500" y1="310" x2="860" y2="110" class="tie close"></line>
+    <line data-a="c" data-b="sci" x1="500" y1="310" x2="140" y2="510" class="tie"></line>
+    <line data-a="c" data-b="cv" x1="500" y1="310" x2="860" y2="510" class="tie"></line>
+    <line data-a="about" data-b="sci" x1="140" y1="110" x2="140" y2="510" class="tie weak"></line>
+    <line data-a="research" data-b="cv" x1="860" y1="110" x2="860" y2="510" class="tie weak"></line>
   </svg>
 
   <div class="node center" style="left:50%;top:50%">
@@ -149,11 +149,55 @@ ul.task-list li input[type="checkbox"] {
     <div class="role">PhD Student in Psychology &amp; Social Policy, Princeton University</div>
   </div>
 
-  <a class="node" href="about.html" style="left:14%;top:17.7%"><div class="dot c1">About me</div></a>
-  <a class="node" href="research.html" style="left:86%;top:17.7%"><div class="dot c2">Research</div></a>
-  <a class="node" href="scicomm.html" style="left:14%;top:82.3%"><div class="dot c3">Science communication</div></a>
-  <a class="node" href="cv.html" style="left:86%;top:82.3%"><div class="dot c4">CV</div></a>
+  <a class="node" data-id="about" data-x="140" data-y="110" href="about.html" style="left:14%;top:17.7%"><div class="dot c1">About me</div></a>
+  <a class="node" data-id="research" data-x="860" data-y="110" href="research.html" style="left:86%;top:17.7%"><div class="dot c2">Research</div></a>
+  <a class="node" data-id="sci" data-x="140" data-y="510" href="scicomm.html" style="left:14%;top:82.3%"><div class="dot c3">Science communication</div></a>
+  <a class="node" data-id="cv" data-x="860" data-y="510" href="cv.html" style="left:86%;top:82.3%"><div class="dot c4">CV</div></a>
 </div>
+
+<script>
+(function(){
+  var net=document.querySelector('.net'); if(!net) return;
+  var mq=window.matchMedia('(max-width: 640px)'), still=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var nodes={}, lines=[].slice.call(net.querySelectorAll('line[data-a]'));
+  nodes.c={x:500,y:310,ox:0,oy:0,tx:0,ty:0,el:null};
+  [].forEach.call(net.querySelectorAll('a.node[data-id]'),function(el){
+    nodes[el.dataset.id]={x:+el.dataset.x,y:+el.dataset.y,ox:0,oy:0,tx:0,ty:0,el:el};
+  });
+  var PUSH=14, running=false;
+  function setTargets(hid){
+    Object.keys(nodes).forEach(function(k){
+      var n=nodes[k]; n.tx=0; n.ty=0;
+      if(!hid||k===hid||k==='c') return;
+      var h=nodes[hid], dx=n.x-h.x, dy=n.y-h.y, d=Math.hypot(dx,dy)||1;
+      n.tx=dx/d*PUSH; n.ty=dy/d*PUSH;
+    });
+    if(!running){running=true; requestAnimationFrame(step);}
+  }
+  function step(){
+    var moving=false, sx=net.clientWidth/1000, sy=net.clientHeight/620;
+    Object.keys(nodes).forEach(function(k){
+      var n=nodes[k]; n.ox+=(n.tx-n.ox)*0.12; n.oy+=(n.ty-n.oy)*0.12;
+      if(Math.abs(n.tx-n.ox)>0.05||Math.abs(n.ty-n.oy)>0.05) moving=true;
+      if(n.el) n.el.style.transform='translate(calc(-50% + '+(n.ox*sx).toFixed(2)+'px), calc(-50% + '+(n.oy*sy).toFixed(2)+'px))';
+    });
+    lines.forEach(function(l){
+      var a=nodes[l.dataset.a], b=nodes[l.dataset.b];
+      l.setAttribute('x1',a.x+a.ox); l.setAttribute('y1',a.y+a.oy);
+      l.setAttribute('x2',b.x+b.ox); l.setAttribute('y2',b.y+b.oy);
+    });
+    if(moving) requestAnimationFrame(step); else running=false;
+  }
+  Object.keys(nodes).forEach(function(k){
+    var el=nodes[k].el; if(!el) return;
+    el.addEventListener('mouseenter',function(){ if(!mq.matches&&!still.matches) setTargets(k); });
+    el.addEventListener('mouseleave',function(){ setTargets(null); });
+    el.addEventListener('focus',function(){ if(!mq.matches&&!still.matches) setTargets(k); });
+    el.addEventListener('blur',function(){ setTargets(null); });
+  });
+  mq.addEventListener('change',function(){ Object.keys(nodes).forEach(function(k){var n=nodes[k]; n.ox=n.oy=n.tx=n.ty=0; if(n.el) n.el.style.transform='';}); });
+})();
+</script>
 
 
 
