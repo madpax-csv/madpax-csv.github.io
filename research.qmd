@@ -36,7 +36,7 @@ The places people live and the resources they hold structure their relationships
 
 ::: {}
 ### Behavior change
-At Behavior Change for Good I contributed to megastudies testing low-cost interventions at scale, from COVID-19 vaccination reminders reaching 3.66 million people to nudges for teachers serving 3 million students.
+At Behavior Change for Good, I worked on large field experiments testing low-cost interventions at scale. One I'm especially proud of is the Student Success study, a randomized field experiment with 12,543 incoming first-year students at 12 U.S. colleges. Before classes began, half of the students were randomly assigned to build social connections with classmates in small groups over Zoom, then stay connected through a group text thread and in person throughout their first term. I also contributed to megastudies of COVID-19 vaccination reminders reaching 3.66 million people and nudges for teachers serving 3 million students.
 :::
 :::
 
