@@ -81,3 +81,30 @@ h2, .h2 { border-bottom: none; margin-top: 2.5rem; }
 .photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-top: 0.75rem; }
 .photo-pair img { width: 100%; height: 260px; object-fit: cover; border-radius: 6px; }
 @media (max-width: 576px) { .photo-pair { grid-template-columns: 1fr; } .photo-pair img { height: auto; } }
+
+// home: site as a social network
+.net-intro { text-align: center; margin: 1rem auto 0; max-width: 900px; }
+.net-intro .label { display: block; }
+.net-intro .name { font-family: "Abril Fatface", Georgia, serif; font-size: clamp(2.6rem, 6.5vw, 4.4rem); line-height: 1.05; color: $espresso; }
+.net-intro .role { font-family: "Newsreader", Georgia, serif; font-style: italic; font-size: 1.25rem; color: $warm-brown; margin-top: .4rem; }
+.net { position: relative; max-width: 1000px; aspect-ratio: 1000 / 620; margin: 1rem auto 2rem; }
+.net-lines { position: absolute; inset: 0; width: 100%; height: 100%; }
+.net-lines .tie { stroke: $cherry; stroke-width: 2.5; stroke-linecap: round; }
+.net-lines .tie.close { stroke-width: 5; }
+.net-lines .tie.weak { stroke: $terracotta; stroke-width: 1.75; stroke-dasharray: 2 7; }
+.node { position: absolute; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center;
+  text-decoration: none; color: $espresso; }
+.node img { width: clamp(90px, 15vw, 150px); aspect-ratio: 1; object-fit: cover; border-radius: 50%;
+  border: 3px solid $mustard; background: $cream; box-shadow: 0 0 0 6px $cream; transition: transform .2s ease; }
+.node span { margin-top: .55rem; font-family: "Newsreader", Georgia, serif; font-weight: 600; font-size: 1.2rem;
+  background: $cream; padding: 0 .4rem; }
+a.node:hover img { transform: scale(1.06); }
+a.node:hover span { color: $cherry; }
+.node.me img { width: clamp(130px, 22vw, 220px); border-color: $cherry; border-width: 4px; }
+.node.me span { font-style: italic; font-weight: 400; }
+@media (max-width: 640px) {
+  .net { aspect-ratio: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .net-lines { display: none; }
+  .node { position: static; transform: none; }
+  .node.me { grid-column: 1 / -1; }
+}

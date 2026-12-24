@@ -1,24 +1,52 @@
 ---
 pagetitle: "Maddy Paxson"
 title-block-banner: false
-page-layout: article
+page-layout: full
 format:
   html:
     title-block-style: none
 ---
 
-::: {.hero}
-::: {.hero-text}
-[Social connection under instability · Behavior change]{.label}
-
-[Maddy Paxson]{.name role="heading" aria-level="1" style="display:block;font-family:'Abril Fatface',Georgia,serif;font-size:clamp(2.8rem,7vw,4.6rem);line-height:1.05;margin-bottom:.75rem"}
-
-[PhD Student in Psychology & Social Policy, Princeton University]{.role style="display:block"}
-
-[About me](about.qmd){.pill .solid} [Research](research.qmd){.pill} [Outreach](scicomm.qmd){.pill} [CV](https://docs.google.com/document/d/1OM5mvu-AH913aBOQ2tgNi_iFSvzx4WRovQZ911-t4IE/export?format=pdf){.pill}
-:::
-
 ```{=html}
-<div class="arch"><img src="images/headshot.jpg" alt="Maddy Paxson"></div>
+<div class="net-intro">
+  <div class="label">Social connection under instability · Behavior change</div>
+  <div class="name" role="heading" aria-level="1">Maddy Paxson</div>
+  <div class="role">PhD Student in Psychology &amp; Social Policy, Princeton University</div>
+</div>
+
+<div class="net" aria-label="Site map drawn as Maddy's social network">
+  <svg class="net-lines" viewBox="0 0 1000 620" preserveAspectRatio="none" aria-hidden="true">
+    <!-- ties from me -->
+    <line x1="500" y1="310" x2="170" y2="150" class="tie close"/>
+    <line x1="500" y1="310" x2="830" y2="150" class="tie close"/>
+    <line x1="500" y1="310" x2="190" y2="500" class="tie"/>
+    <line x1="500" y1="310" x2="810" y2="500" class="tie"/>
+    <!-- ties between nodes -->
+    <line x1="170" y1="150" x2="190" y2="500" class="tie weak"/>
+    <line x1="830" y1="150" x2="810" y2="500" class="tie weak"/>
+    <line x1="170" y1="150" x2="830" y2="150" class="tie weak"/>
+  </svg>
+
+  <div class="node me" style="left:50%;top:50%">
+    <img src="images/headshot.jpg" alt="Maddy Paxson">
+    <span>me</span>
+  </div>
+
+  <a class="node" href="about.html" style="left:17%;top:24%">
+    <img src="images/unmoored-talk.jpg" alt="" style="object-position:84% 50%">
+    <span>About me</span>
+  </a>
+  <a class="node" href="research.html" style="left:83%;top:24%">
+    <img src="images/college-talk.jpg" alt="" style="object-position:70% 50%">
+    <span>Research</span>
+  </a>
+  <a class="node" href="scicomm.html" style="left:19%;top:81%">
+    <img src="images/spring-into-science.jpg" alt="">
+    <span>Outreach</span>
+  </a>
+  <a class="node" href="cv.html" style="left:81%;top:81%">
+    <img src="images/spsp-2025.jpg" alt="" style="object-position:22% 50%">
+    <span>CV</span>
+  </a>
+</div>
 ```
-:::
