@@ -2,7 +2,7 @@
 // Maddy — Frescoed library palette (parchment, travertine, deep green, terracotta, gold)
 $cream: #F4ECDC; $paper: #FAF5EA; $sand: #E9E0CD; $espresso: #2E2A25;
 $warm-brown: #5E5244; $taupe: #75685A; $light-tan: #CDB98A; $light-sand: #E3D9C4;
-$cherry: #2F5743; $dark-cherry: #1F3D2F; $mustard: #C9A24E; $velvet-blue: #A7BFBB;
+$cherry: #4C6B7D; $dark-cherry: #34505F; $mustard: #C9A24E; $velvet-blue: #B3C6CB;
 $terracotta: #C4826A;
 
 $body-bg: $cream;
@@ -64,7 +64,7 @@ h2, .h2 { border-bottom: none; margin-top: 2.5rem; }
 
 // dark feature band
 .band { background: $velvet-blue; color: $espresso; padding: 2rem 2rem; margin: 2.5rem 0; }
-.band .label { color: $cherry; }
+.band .label { color: $dark-cherry; font-weight: 600; }
 .band a { color: $cherry; }
 .band blockquote, .band p.quote { font-family: "Newsreader", Georgia, serif; font-style: italic; font-size: 1.35rem; margin: 0; border: none; padding: 0; color: $espresso; }
 
