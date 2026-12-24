@@ -4,9 +4,8 @@ title: "About Me"
 
 ::: {.hero}
 ::: {.hero-text}
-I'm a PhD student in the Joint Degree Program in Psychology and Social Policy at Princeton University.
+I'm a third-year PhD student in the Joint Degree Program in Psychology and Social Policy at Princeton University.
 
-## Research
 
 ::: {.lead-question}
 If our relationships are held within social structures, what happens when those structures change?
