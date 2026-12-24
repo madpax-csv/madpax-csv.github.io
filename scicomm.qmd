@@ -62,6 +62,8 @@ Science communication training through the Department of Psychology (Simply Expl
 [2022]{.label style="margin-bottom:.3rem"}
 
 ### Scientist Spotlight, University of Michigan Museum of Natural History
+
+![](images/umich-spotlight.jpg){fig-alt="Maddy at a table sharing a research activity with museum visitors, including children and parents" style="width:100%;border-radius:6px;margin-top:.5rem"}
 :::
 
 ::: {.area}
