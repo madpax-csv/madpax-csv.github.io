@@ -50,7 +50,9 @@ A public talk on *Socioeconomic Status and Support after Loss*, sharing what our
 [2026]{.label style="margin-bottom:.3rem"}
 
 ### Spring into Science, Princeton University
-A science communication event for school-aged students and families. For the ARC Lab, I presented a hands-on demonstration in which visitors drew their own social networks, mapping the people they're closest to and how those people connect to one another. Along the way, we talked about how social psychologists use networks to understand how the number and quality of our relationships shape our lives.
+A science communication event for school-aged students and families. For the ARC Lab, I created a hands-on demonstration in which visitors drew their own social networks, mapping the people they're closest to and how those people connect to one another. Along the way, we talked about how social psychologists use networks to understand how the number and quality of our relationships shape our lives.
+
+![](images/spring-into-science.jpg){fig-alt="Two young visitors holding up the social network drawings they made, with circles for friends and family connected to me" style="width:50%;border-radius:6px;margin-top:.75rem"}
 :::
 
 ::: {.area}
