@@ -12,7 +12,7 @@ These changes may differ in valence, size, and impact by social class and status
 
 ::: {.area}
 ### What happens to friendships from home when students leave for college?
-The transition to college is a period of significant upheaval as students adjust to new people, routines, and expectations. When we study how people adapt to change, we often focus on the new context. But students are also navigating changes to the relationships they leave behind. For Black and Latine students at predominantly White institutions, friendships from home may be especially important, and could either ease or add to the challenges of the transition. Using a two-year longitudinal study, Professor R. M. Carey and I track students' home friendships before, throughout, and after the move to college.
+Major life transitions disrupt the structures that sustain close relationships. However, little is known about what predicts which friendships endure and for whom. One such transition is the transition to college. Across two studies, we used the transition to college to understand loss of connection to friends from home, its relationship with well-being, and the contextual, relational, and personal factors that predict it. Across both studies, connection to home friends was greater among students who were more satisfied with life on campus. Friendships that were longer-lasting and less stressful were less likely to lose connection over time. Notably, being an underrepresented racial minority student was one of the strongest predictors of losing connection to friendships from home.
 :::
 
 ::: {.area}
