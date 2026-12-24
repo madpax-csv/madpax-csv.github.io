@@ -22,6 +22,12 @@ title: "For Fun"
 *A show or film here.*
 :::
 
+::: {.area}
+[Talking to]{.label style="margin-bottom:.3rem"}
+
+*People or conversations shaping your thinking here.*
+:::
+
 ## Off the clock
 
 *What you do in your free time, with a photo or two.*
