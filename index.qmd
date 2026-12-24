@@ -23,7 +23,7 @@ format:
 ```
 :::
 
-I am a PhD student in the Joint Degree Program in Psychology and Social Policy at Princeton University, where I am a Presidential Fellow. I study how people build, keep, and lose social connection, and how that process is shaped by the places they live and the resources they have.
+I am a PhD student in the Joint Degree Program in Psychology and Social Policy at Princeton University. I study how people build, keep, and lose social connection, and how that process is shaped by the places they live and the resources they have.
 
 Much of my work looks at life transitions, such as starting college or coping with a loss, when social networks are most likely to shift. I am especially interested in why those transitions erode support for some people more than others, and what that means for inequality.
 
