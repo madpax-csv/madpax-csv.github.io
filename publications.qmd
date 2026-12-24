@@ -38,6 +38,9 @@ Kuan, R., Milkman, K., Ellis, S. F., Gromet, D., Zhu, K., Jung, Y., Van den Bult
 [Paxson, M. K.]{.me}, & Carey, R. Predicting friendship network atrophy: Maintenance and atrophy in the transition to college. Society for Personality and Social Psychology, Denver, CO, February 2025; Princeton Broadening Relationships Conference, Princeton, NJ, May 2026.
 :::
 
+![](images/spsp-2025.jpg){fig-alt="Maddy standing beside her poster Predicting Friendship Network Changes at SPSP 2025" style="width:60%;border-radius:6px;margin:.25rem 0 1rem"}
+
+
 ::: {.pub}
 [Paxson, M. K.]{.me}, Salazar, M., From, A., Edelstein, R., & Lee, F. Color-evasive racial ideology in interracial romantic relationships. Society for Personality and Social Psychology, San Francisco, CA, February 2022.
 :::
