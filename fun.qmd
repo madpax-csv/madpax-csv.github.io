@@ -20,22 +20,31 @@ title: "For Fun"
 
 ## Off the clock
 
-::: {.area}
-[Drama]{.label style="margin-bottom:.3rem"}
+Acting, traveling, volleyball, making music with friends, watching football, hosting parties, and hanging with my dog Winnie.
 
-I love acting because, like the social sciences, it challenges you to walk around in someone else's skin. My most recent role was Amanda in [*The Glass Menagerie*](https://www.dailyprincetonian.com/article/2026/10/princeton-prospect-arts-theater-student-tennessee-williams).
-
-::: {.inspo .wide}
-::: {.inspo-item}
-![](images/glass-menagerie.jpg){fig-alt="Maddy as Amanda in The Glass Menagerie, in a yellow dress beside a scene partner holding daffodils"}
-
-*The Glass Menagerie*
-:::
-
-::: {.inspo-item}
-![](images/all-my-sons.jpg){fig-alt="Maddy in a red dress in a scene from All My Sons"}
-
-*All My Sons*
-:::
-:::
-:::
+```{=html}
+<div class="carousel-strip column-page">
+  <button class="cs-btn prev" aria-label="Previous photos">&#8249;</button>
+  <div class="cs-track" tabindex="0" aria-label="Photos from off the clock">
+    <img src="images/glass-menagerie.jpg" alt="Maddy as Amanda in The Glass Menagerie" loading="lazy">
+    <img src="images/fun-winnie-snow.jpg" alt="Maddy crouching in the snow with her dog Winnie in a red sweater" loading="lazy">
+    <img src="images/fun-iceland.jpg" alt="Maddy and a friend in front of a waterfall in Iceland" loading="lazy">
+    <img src="images/fun-ukulele.jpg" alt="Maddy playing ukulele and singing" loading="lazy">
+    <img src="images/fun-friends-princeton.jpg" alt="Selfie of Maddy and two friends in Princeton gear" loading="lazy">
+    <img src="images/all-my-sons.jpg" alt="Maddy in a scene from All My Sons" loading="lazy">
+    <img src="images/fun-miyajima.jpg" alt="Maddy wading in front of the floating torii gate at Miyajima, Japan" loading="lazy">
+    <img src="images/fun-winnie-hug.jpg" alt="Maddy holding Winnie" loading="lazy">
+    <img src="images/fun-london.jpg" alt="Maddy on a bridge over the Thames with Tower Bridge behind her" loading="lazy">
+    <img src="images/fun-band.jpg" alt="Maddy with friends at the Battle of the Alumni Bands tent" loading="lazy">
+    <img src="images/fun-machu-picchu.jpg" alt="Maddy and a friend at Machu Picchu" loading="lazy">
+  </div>
+  <button class="cs-btn next" aria-label="Next photos">&#8250;</button>
+</div>
+<script>
+document.querySelectorAll('.carousel-strip').forEach(function(c){
+  var t=c.querySelector('.cs-track');
+  c.querySelector('.prev').addEventListener('click',function(){ t.scrollBy({left:-t.clientWidth*0.8,behavior:'smooth'}); });
+  c.querySelector('.next').addEventListener('click',function(){ t.scrollBy({left:t.clientWidth*0.8,behavior:'smooth'}); });
+});
+</script>
+```

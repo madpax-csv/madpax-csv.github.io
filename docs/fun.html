@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-312e9383e942b9483bdfaeb9fcafe5b2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-18de9e71e471a80fd503147ce249e292.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -132,7 +132,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content page-columns page-full" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -166,22 +166,33 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </section>
-<section id="off-the-clock" class="level2">
+<section id="off-the-clock" class="level2 page-columns page-full">
 <h2 class="anchored" data-anchor-id="off-the-clock">Off the clock</h2>
-<div class="area">
-<p><span class="label" style="margin-bottom:.3rem">Drama</span></p>
-<p>I love acting because, like the social sciences, it challenges you to walk around in someone else’s skin. My most recent role was Amanda in <a href="https://www.dailyprincetonian.com/article/2026/10/princeton-prospect-arts-theater-student-tennessee-williams"><em>The Glass Menagerie</em></a>.</p>
-<div class="inspo wide">
-<div class="inspo-item">
-<p><img src="images/glass-menagerie.jpg" class="img-fluid" alt="Maddy as Amanda in The Glass Menagerie, in a yellow dress beside a scene partner holding daffodils"></p>
-<p><em>The Glass Menagerie</em></p>
+<p>Acting, traveling, volleyball, making music with friends, watching football, hosting parties, and hanging with my dog Winnie.</p>
+<div class="carousel-strip column-page">
+  <button class="cs-btn prev" aria-label="Previous photos">‹</button>
+  <div class="cs-track" tabindex="0" aria-label="Photos from off the clock">
+    <img src="images/glass-menagerie.jpg" alt="Maddy as Amanda in The Glass Menagerie" loading="lazy">
+    <img src="images/fun-winnie-snow.jpg" alt="Maddy crouching in the snow with her dog Winnie in a red sweater" loading="lazy">
+    <img src="images/fun-iceland.jpg" alt="Maddy and a friend in front of a waterfall in Iceland" loading="lazy">
+    <img src="images/fun-ukulele.jpg" alt="Maddy playing ukulele and singing" loading="lazy">
+    <img src="images/fun-friends-princeton.jpg" alt="Selfie of Maddy and two friends in Princeton gear" loading="lazy">
+    <img src="images/all-my-sons.jpg" alt="Maddy in a scene from All My Sons" loading="lazy">
+    <img src="images/fun-miyajima.jpg" alt="Maddy wading in front of the floating torii gate at Miyajima, Japan" loading="lazy">
+    <img src="images/fun-winnie-hug.jpg" alt="Maddy holding Winnie" loading="lazy">
+    <img src="images/fun-london.jpg" alt="Maddy on a bridge over the Thames with Tower Bridge behind her" loading="lazy">
+    <img src="images/fun-band.jpg" alt="Maddy with friends at the Battle of the Alumni Bands tent" loading="lazy">
+    <img src="images/fun-machu-picchu.jpg" alt="Maddy and a friend at Machu Picchu" loading="lazy">
+  </div>
+  <button class="cs-btn next" aria-label="Next photos">›</button>
 </div>
-<div class="inspo-item">
-<p><img src="images/all-my-sons.jpg" class="img-fluid" alt="Maddy in a red dress in a scene from All My Sons"></p>
-<p><em>All My Sons</em></p>
-</div>
-</div>
-</div>
+<script>
+document.querySelectorAll('.carousel-strip').forEach(function(c){
+  var t=c.querySelector('.cs-track');
+  c.querySelector('.prev').addEventListener('click',function(){ t.scrollBy({left:-t.clientWidth*0.8,behavior:'smooth'}); });
+  c.querySelector('.next').addEventListener('click',function(){ t.scrollBy({left:t.clientWidth*0.8,behavior:'smooth'}); });
+});
+</script>
 
 
 </section>
