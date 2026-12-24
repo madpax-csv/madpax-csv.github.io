@@ -113,8 +113,8 @@ a.node:hover .dot { transform: scale(1.07); }
 }
 
 // science communication: flip tiles
-.flip-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 1.5rem; }
-.flip { perspective: 1200px; height: 440px; cursor: pointer; outline: none; }
+.flip-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 1.5rem; }
+.flip { perspective: 1200px; height: 460px; cursor: pointer; outline: none; }
 .flip-inner { position: relative; width: 100%; height: 100%; transition: transform .6s ease; transform-style: preserve-3d; }
 .flip.flipped .flip-inner, .flip:focus-visible .flip-inner { transform: rotateY(180deg); }
 @media (hover: hover) { .flip:hover .flip-inner { transform: rotateY(180deg); } }

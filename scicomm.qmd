@@ -5,7 +5,7 @@ title: "Science Communication"
 Sharing research on relationships with the people living them. *Tap a tile to flip it.*
 
 ```{=html}
-<div class="flip-grid">
+<div class="flip-grid column-page">
   <div class="flip" tabindex="0" role="button" aria-pressed="false">
     <div class="flip-inner">
       <div class="flip-front"><img src="images/nerdy-nook.jpg" alt="Maddy presenting a slide titled How Well We Cope = Stress + Support at the Princeton Public Library" style="object-position:50% 50%"><div class="cap"><span class="meta">2026 · Speaker</span><span class="t">"Nerdy Nook" Talk Series</span></div></div>
@@ -28,12 +28,6 @@ Sharing research on relationships with the people living them. *Tap a tile to fl
     <div class="flip-inner">
       <div class="flip-front"><img src="images/preoccupied.jpg" alt="Pre-Occupied podcast cover art" style="object-fit:contain;background:#2a3590;padding-bottom:4.5rem"><div class="cap"><span class="meta">2018–2021 · Co-producer and host</span><span class="t"><em>Pre-Occupied</em> podcast</span></div></div>
       <div class="flip-back"><p class="meta">2018–2021 · Co-producer and host</p><h3><em>Pre-Occupied</em> podcast</h3><p>A podcast for undergraduates interested in psychology. Available on <a href="https://open.spotify.com/show/3hY0XtuQIa8lSHqGNBqIY3">Spotify</a> and Apple Podcasts.</p></div>
-    </div>
-  </div>
-  <div class="flip" tabindex="0" role="button" aria-pressed="false">
-    <div class="flip-inner">
-      <div class="flip-front no-photo"><div class="cap"><span class="meta">2025</span><span class="t">Simply Explained &amp; LabTales Workshops</span></div></div>
-      <div class="flip-back"><p class="meta">2025</p><h3>Simply Explained and <a href="https://gradschool.princeton.edu/events/2026/lab-tales-science-storytelling-workshop-2026">LabTales</a> Workshops, Princeton University</h3><p>Science communication training through the Department of Psychology (Simply Explained) and the Council on Science and Technology (LabTales).</p></div>
     </div>
   </div>
 </div>
