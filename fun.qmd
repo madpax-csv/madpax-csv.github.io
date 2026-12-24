@@ -4,7 +4,7 @@ title: "For Fun"
 
 ## Currently obsessed with...
 
-::: {.inspo .three}
+::: {.inspo .tiles}
 ::: {.inspo-item}
 ![](images/executrix.jpg){fig-alt="Cover of Executrix by Brittany Perham"}
 
@@ -21,6 +21,12 @@ title: "For Fun"
 ![](images/glass-menagerie-cover.jpg){fig-alt="Cover of The Glass Menagerie by Tennessee Williams"}
 
 [*The Glass Menagerie*](https://www.dailyprincetonian.com/article/2026/10/princeton-prospect-arts-theater-student-tennessee-williams) by Tennessee Williams
+:::
+
+::: {.inspo-item}
+![](images/frenzy.jpg){fig-alt="Frenzy app icon: a black scribbled cat on pink"}
+
+[Frenzy](https://apps.apple.com/us/app/frenzy-friends-only/id6753807741), an app for staying in touch with friends
 :::
 :::
 
