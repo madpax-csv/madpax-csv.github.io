@@ -18,6 +18,16 @@ title: "For Fun"
 :::
 :::
 
+### Memes on my For You Page
+
+```{=html}
+<div class="meme-collage">
+  <img src="images/meme-transitional.jpg" alt="Meme: how it feels to be in a transitional period" class="m1">
+  <img src="images/meme-snoopy.jpg" alt="Meme: Snoopy sadly showering, captioned me living in another city without my mom" class="m2">
+  <img src="images/meme-cats.jpg" alt="Meme: two cats cuddling, captioned example of social behaviour" class="m3">
+</div>
+```
+
 ## Off the clock
 
 Acting, traveling, volleyball, making music with friends, watching football, hosting parties, and hanging with my dog Winnie.

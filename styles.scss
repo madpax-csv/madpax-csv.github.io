@@ -149,3 +149,12 @@ a.node:hover .dot { transform: scale(1.07); }
 .cs-btn:hover { background: $cherry; color: $cream; }
 .cs-btn.prev { left: -10px; } .cs-btn.next { right: -10px; }
 @media (max-width: 576px) { .cs-track img { height: 260px; } .cs-btn { display: none; } }
+
+// for fun: meme collage
+.meme-collage { display: flex; justify-content: center; align-items: center; gap: 0; margin: 1.25rem 0 2.5rem; flex-wrap: wrap; }
+.meme-collage img { width: 34%; max-width: 300px; background: $paper; padding: 8px 8px 22px; border-radius: 3px; box-shadow: 0 3px 10px rgba(46,42,37,.22); transition: transform .25s ease; position: relative; }
+.meme-collage .m1 { transform: rotate(-5deg); z-index: 1; }
+.meme-collage .m2 { transform: rotate(3deg) translateY(14px); margin: 0 -18px; z-index: 2; }
+.meme-collage .m3 { transform: rotate(-2deg); z-index: 1; }
+.meme-collage img:hover { transform: rotate(0) scale(1.06); z-index: 3; }
+@media (max-width: 576px) { .meme-collage img { width: 80%; margin: .5rem 0 !important; } }
