@@ -15,24 +15,10 @@ format:
 
 [PhD Student in Psychology & Social Policy, Princeton University]{.role style="display:block"}
 
-[Research](research.qmd){.pill .solid} [Publications](publications.qmd){.pill} [CV](https://docs.google.com/document/d/1OM5mvu-AH913aBOQ2tgNi_iFSvzx4WRovQZ911-t4IE/export?format=pdf){.pill}
+[About me](about.qmd){.pill .solid} [Research](research.qmd){.pill} [Publications](publications.qmd){.pill} [CV](https://docs.google.com/document/d/1OM5mvu-AH913aBOQ2tgNi_iFSvzx4WRovQZ911-t4IE/export?format=pdf){.pill}
 :::
 
 ```{=html}
 <div class="arch"><img src="images/headshot.jpg" alt="Maddy Paxson"></div>
 ```
-:::
-
-I am a PhD student in the Joint Degree Program in Psychology and Social Policy at Princeton University. I study how people build, keep, and lose social connection, and how that process is shaped by the places they live and the resources they have.
-
-Much of my work looks at life transitions, such as starting college or coping with a loss, when social networks are most likely to shift. I am especially interested in why those transitions erode support for some people more than others, and what that means for inequality.
-
-Before Princeton, I was a Research Coordinator at Behavior Change for Good at the Wharton School, where I worked on large field megastudies of vaccination and student achievement. I received my B.A. in Psychology with Highest Distinction and Honors from the University of Michigan.
-
-::: {.band}
-[Education]{.label}
-
-**Princeton University** · PhD, Psychology & Social Policy · 2024–present
-
-**University of Michigan** · B.A., Psychology, Highest Distinction & Honors · 2022
 :::

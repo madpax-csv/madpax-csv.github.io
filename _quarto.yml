@@ -10,6 +10,8 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - href: about.qmd
+        text: About Me
       - href: research.qmd
         text: Research
       - href: scicomm.qmd
