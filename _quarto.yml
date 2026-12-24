@@ -16,8 +16,6 @@ website:
         text: Research
       - href: scicomm.qmd
         text: Outreach
-      - href: publications.qmd
-        text: Publications
       - href: cv.qmd
         text: CV
   page-footer:

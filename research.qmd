@@ -16,7 +16,12 @@ These changes may differ in valence, size, and impact by social class and status
 
 We followed a cohort of incoming college students over 2 years to understand loss of connection to friends from home, its relationship with well-being, and the contextual, relational, and personal factors that predict it. We found that students lose connection to friends from home over time, and that connection to these home friends predicts well-being, even once accounting for connection on campus. Notably, being an underrepresented racial minority student was one of the strongest predictors of losing connection to friendships from home.
 
-![](images/college-talk.jpg){fig-alt="Maddy standing beside a title slide reading Friendship Network Changes Among Underrepresented Minority Students during the Transition to College" style="width:100%;border-radius:6px;margin-top:.75rem"}
+```{=html}
+<div class="photo-pair">
+<img src="images/college-talk.jpg" alt="Maddy standing beside a title slide reading Friendship Network Changes Among Underrepresented Minority Students during the Transition to College">
+<img src="images/spsp-2025.jpg" alt="Maddy standing beside her poster Predicting Friendship Network Changes at SPSP 2025">
+</div>
+```
 :::
 
 ::: {.area}
