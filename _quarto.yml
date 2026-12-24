@@ -12,10 +12,8 @@ website:
         text: Home
       - href: research.qmd
         text: Research
-      - href: teaching.qmd
-        text: Teaching
       - href: scicomm.qmd
-        text: Outreach
+        text: Teaching & Outreach
       - href: publications.qmd
         text: Publications
       - href: cv.qmd
