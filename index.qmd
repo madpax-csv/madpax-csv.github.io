@@ -27,25 +27,11 @@ format:
     <line x1="170" y1="150" x2="830" y2="150" class="tie weak"/>
   </svg>
 
-  <div class="node me" style="left:50%;top:50%">
-    <div class="me-circle">me</div>
-  </div>
+  <div class="node me" style="left:50%;top:50%"><div class="dot">me</div></div>
 
-  <a class="node" href="about.html" style="left:17%;top:24%">
-    <img src="images/headshot.jpg" alt="">
-    <span>About me</span>
-  </a>
-  <a class="node" href="research.html" style="left:83%;top:24%">
-    <img src="images/college-talk.jpg" alt="" style="object-position:30% 50%">
-    <span>Research</span>
-  </a>
-  <a class="node" href="scicomm.html" style="left:19%;top:81%">
-    <img src="images/spring-into-science.jpg" alt="">
-    <span>Outreach</span>
-  </a>
-  <a class="node" href="cv.html" style="left:81%;top:81%">
-    <img src="images/spsp-2025.jpg" alt="" style="object-position:72% 45%">
-    <span>CV</span>
-  </a>
+  <a class="node" href="about.html" style="left:17%;top:24%"><div class="dot c1">About me</div></a>
+  <a class="node" href="research.html" style="left:83%;top:24%"><div class="dot c2">Research</div></a>
+  <a class="node" href="scicomm.html" style="left:19%;top:81%"><div class="dot c3">Outreach</div></a>
+  <a class="node" href="cv.html" style="left:81%;top:81%"><div class="dot c4">CV</div></a>
 </div>
 ```
