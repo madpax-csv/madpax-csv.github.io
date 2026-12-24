@@ -1,0 +1,17 @@
+---
+title: "Contact"
+---
+
+::: {.contact-list}
+[Email]{.label}
+
+[madpax@princeton.edu](mailto:madpax@princeton.edu)
+
+[Bluesky]{.label}
+
+[\@madpax.bsky.social](https://bsky.app/profile/madpax.bsky.social)
+
+[X / Twitter]{.label}
+
+[\@itsmadpax](https://x.com/itsmadpax)
+:::

@@ -20,6 +20,8 @@ website:
         text: CV
       - href: fun.qmd
         text: For Fun
+      - href: contact.qmd
+        text: Contact
   page-footer:
     center: "© 2026 Maddy Paxson · Built with [Quarto](https://quarto.org)"
 

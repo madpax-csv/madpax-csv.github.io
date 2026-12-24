@@ -87,7 +87,7 @@ h2, .h2 { border-bottom: none; margin-top: 2.5rem; }
 .node.center .label { display: block; margin-bottom: .3rem; }
 .node.center .name { font-family: "Abril Fatface", Georgia, serif; font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.05; color: $espresso; }
 .node.center .role { font-family: "Newsreader", Georgia, serif; font-style: italic; font-size: clamp(1rem, 1.6vw, 1.2rem); color: $warm-brown; margin-top: .4rem; }
-.net { position: relative; max-width: 1000px; aspect-ratio: 1000 / 620; margin: 2.5rem auto 2rem; }
+.net { position: relative; max-width: 1000px; aspect-ratio: 1000 / 700; margin: 1.5rem auto 2rem; }
 .net-lines { position: absolute; inset: 0; width: 100%; height: 100%; }
 .net-lines .tie { stroke: $cherry; stroke-width: 2.5; stroke-linecap: round; }
 .net-lines .tie.close { stroke-width: 5; }
@@ -100,6 +100,8 @@ h2, .h2 { border-bottom: none; margin-top: 2.5rem; }
 .dot.c1 { background: $terracotta; color: $paper; }
 .dot.c2 { background: $mustard; color: $espresso; }
 .dot.c3 { background: $velvet-blue; color: $espresso; font-size: clamp(.85rem, 1.5vw, 1.05rem); }
+.dot.c5 { background: $cherry; color: $cream; }
+.dot.c6 { background: lighten($terracotta, 14%); color: $espresso; }
 .dot.c4 { background: $light-tan; color: $espresso; }
 .node.contact { background: $cream; padding: .6rem .9rem; border-left: 3px solid $mustard; text-align: left; align-items: flex-start; font-size: .95rem; line-height: 1.5; }
 .node.contact .label { margin-bottom: .1rem; }
