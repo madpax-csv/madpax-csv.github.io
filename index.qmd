@@ -28,16 +28,15 @@ format:
   </svg>
 
   <div class="node me" style="left:50%;top:50%">
-    <img src="images/headshot.jpg" alt="Maddy Paxson">
-    <span>me</span>
+    <div class="me-circle">me</div>
   </div>
 
   <a class="node" href="about.html" style="left:17%;top:24%">
-    <img src="images/unmoored-talk.jpg" alt="" style="object-position:84% 50%">
+    <img src="images/headshot.jpg" alt="">
     <span>About me</span>
   </a>
   <a class="node" href="research.html" style="left:83%;top:24%">
-    <img src="images/college-talk.jpg" alt="" style="object-position:70% 50%">
+    <img src="images/college-talk.jpg" alt="" style="object-position:30% 50%">
     <span>Research</span>
   </a>
   <a class="node" href="scicomm.html" style="left:19%;top:81%">
@@ -45,7 +44,7 @@ format:
     <span>Outreach</span>
   </a>
   <a class="node" href="cv.html" style="left:81%;top:81%">
-    <img src="images/spsp-2025.jpg" alt="" style="object-position:22% 50%">
+    <img src="images/spsp-2025.jpg" alt="" style="object-position:72% 45%">
     <span>CV</span>
   </a>
 </div>
