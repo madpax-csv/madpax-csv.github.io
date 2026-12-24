@@ -73,4 +73,6 @@ Science communication training through the Department of Psychology (Simply Expl
 
 ### *Pre-Occupied* podcast
 Available on Spotify and Apple Podcasts.
+
+![](images/preoccupied.jpg){fig-alt="Pre-Occupied podcast cover art" style="width:220px;border-radius:6px;margin-top:.5rem"}
 :::
