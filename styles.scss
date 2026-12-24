@@ -74,7 +74,7 @@ h2, .h2 { border-bottom: none; margin-top: 2.5rem; }
 @media (max-width: 576px) { .cv-row { grid-template-columns: 1fr; gap: 0.1rem; } }
 
 // research lead question
-.lead-question { font-family: "Fraunces", Georgia, serif; font-size: clamp(1.5rem, 3.2vw, 2.1rem); line-height: 1.25;
+.lead-question { font-family: "DM Sans", Arial, sans-serif; font-weight: 500; letter-spacing: -.01em; font-size: clamp(1.5rem, 3.2vw, 2.1rem); line-height: 1.25;
   color: $espresso; margin: 0.5rem 0 1.75rem; padding-left: 1.25rem; border-left: 4px solid $mustard; }
 
 // two photos side by side
