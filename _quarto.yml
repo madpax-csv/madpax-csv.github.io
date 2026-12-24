@@ -12,6 +12,8 @@ website:
         text: Home
       - href: research.qmd
         text: Research
+      - href: scicomm.qmd
+        text: Science Communication
       - href: publications.qmd
         text: Publications
       - href: cv.qmd

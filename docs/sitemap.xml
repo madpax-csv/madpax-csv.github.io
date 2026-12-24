@@ -1,19 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://madpax-csv.github.io/index.html</loc>
-    <lastmod>2026-12-24T17:11:48.510Z</lastmod>
+    <loc>https://madpax-csv.github.io/scicomm.html</loc>
+    <lastmod>2026-12-24T18:18:36.716Z</lastmod>
   </url>
   <url>
-    <loc>https://madpax-csv.github.io/research.html</loc>
-    <lastmod>2026-12-24T18:16:28.820Z</lastmod>
+    <loc>https://madpax-csv.github.io/publications.html</loc>
+    <lastmod>2026-12-11T18:21:57.064Z</lastmod>
   </url>
   <url>
     <loc>https://madpax-csv.github.io/cv.html</loc>
     <lastmod>2026-12-11T18:21:57.063Z</lastmod>
   </url>
   <url>
-    <loc>https://madpax-csv.github.io/publications.html</loc>
-    <lastmod>2026-12-11T18:21:57.064Z</lastmod>
+    <loc>https://madpax-csv.github.io/research.html</loc>
+    <lastmod>2026-12-24T18:16:28.820Z</lastmod>
+  </url>
+  <url>
+    <loc>https://madpax-csv.github.io/index.html</loc>
+    <lastmod>2026-12-24T17:11:48.510Z</lastmod>
   </url>
 </urlset>
