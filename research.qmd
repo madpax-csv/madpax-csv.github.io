@@ -9,29 +9,20 @@ If our relationships are held within social structures, like classrooms, offices
 Many of our closest ties are anchored in shared settings. Those settings do much of the work of a relationship for us: they bring us into contact without planning, give us shared people and reference points, and make it the default that we will keep seeing each other. My research follows what happens to relationships when that support falls away, and who is most likely to lose connection as a result.
 
 ::: {.area}
-### What keeps a relationship going?
-Much of the upkeep of a friendship happens without anyone deciding to do it. I study the everyday conditions, like routine contact and shared surroundings, that keep relationships steady, and what people have to do on purpose once those conditions are gone.
+### What happens to friendships from home when students leave for college?
+Starting college pulls students out of the schools, neighborhoods, and families that held their friendships together. With R. M. Carey, I track which ties are maintained and which atrophy during the transition to college, and why underrepresented minority students may face steeper losses.
 :::
 
 ::: {.area}
-### What happens to relationships when life changes?
-Starting college, moving, changing jobs, and losing a loved one all reshape who we see and who we can lean on. I examine how social networks shift during these transitions and what those shifts mean for well-being.
+### Who gets support after a loss?
+Losing a loved one can reshape a person's whole social world. I study how socioeconomic status shapes the support people receive after a loss, and who is more likely to be left without it.
 :::
 
 ::: {.area}
-### Whose relationships are most at risk?
-The places people live and the resources they have shape how easily they can keep their ties. I ask how socioeconomic status and minority status affect who loses connection during transitions, for example among underrepresented students starting college and among people coping with loss.
+### What happens to a relationship when the structure holding it disappears?
+Some relationships are moored: a workplace, school, neighborhood, or household keeps them going through routine contact, shared people, and the expectation of seeing each other again. When that structure changes, through a job change, a move, or graduation, the tie becomes unmoored and has to be renegotiated or it drifts. I am developing a theory of moored and unmoored relationships to explain when ties survive these changes.
 :::
 
-::: {.area}
-### Can we help people stay connected?
+## Previous work
+
 At Behavior Change for Good, I worked on large field experiments testing low-cost interventions at scale. One I'm especially proud of is the Student Success study, a randomized field experiment with 12,543 incoming first-year students at 12 U.S. colleges. Before classes began, half of the students were randomly assigned to build social connections with classmates in small groups over Zoom, then stay connected through a group text thread and in person throughout their first term. I also contributed to megastudies of COVID-19 vaccination reminders reaching 3.66 million people and nudges for teachers serving 3 million students.
-:::
-
-::: {.band}
-[Current project]{.label}
-
-[Erosion of social networks in the transition to college.]{.quote style="font-family:Newsreader,Georgia,serif;font-style:italic;font-size:1.35rem;display:block;margin-bottom:.5rem"}
-
-With R. M. Carey, I track how students' friendship networks are maintained or atrophy after they arrive at college, and why underrepresented minority students may face steeper losses.
-:::
