@@ -34,6 +34,12 @@ title: "For Fun"
 
 ["The Focused Organization of Social Ties"](https://doi.org/10.1086/227352) by Scott L. Feld (1981)
 :::
+
+::: {.inspo-item}
+![](images/leaving-the-island.jpg){fig-alt="Headline card: Leaving the island: The messy, contentious reality of climate relocation"}
+
+["Leaving the island: The messy, contentious reality of climate relocation"](https://publicintegrity.org/environment/harms-way/leaving-isle-de-jean-charles-climate-relocation/) by Olga Loginova and Zak Cassel, Center for Public Integrity (2022)
+:::
 :::
 
 ## Off the clock
