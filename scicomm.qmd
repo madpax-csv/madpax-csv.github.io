@@ -1,5 +1,5 @@
 ---
-title: "Science Communication"
+title: "Science Outreach"
 ---
 
 I'm always looking for opportunities to share social psychology with the public. Please [reach out](mailto:madpax@princeton.edu) if you'd like me to speak with your school, library, or community group.
@@ -8,6 +8,12 @@ I'm always looking for opportunities to share social psychology with the public.
 
 ```{=html}
 <div class="flip-grid column-page">
+  <div class="flip" tabindex="0" role="button" aria-pressed="false">
+    <div class="flip-inner">
+      <div class="flip-front"><img src="images/teaching.jpg" alt="Maddy standing beneath a slide reading Social psychology in the wild: Intervention Science" style="object-position:25% 50%"><div class="cap"><span class="meta">2026 · Guest lecturer</span><span class="t">Introduction to Social Psychology</span></div></div>
+      <div class="flip-back"><p class="meta">2026 · Guest lecturer</p><h3>Introduction to Social Psychology, Princeton University</h3><p>A guest lecture on behavior change and intervention science for Prof. Diana Tamir's course (PSYCH 252).</p></div>
+    </div>
+  </div>
   <div class="flip" tabindex="0" role="button" aria-pressed="false">
     <div class="flip-inner">
       <div class="flip-front"><img src="images/nerdy-nook.jpg" alt="Maddy presenting a slide titled How Well We Cope = Stress + Support at the Princeton Public Library" style="object-position:50% 50%"><div class="cap"><span class="meta">2026 · Speaker</span><span class="t">"Nerdy Nook" Talk Series</span></div></div>

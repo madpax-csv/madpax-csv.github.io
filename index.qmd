@@ -27,7 +27,7 @@ format:
 
   <a class="node" data-id="about" data-x="140" data-y="110" href="about.html" style="left:14%;top:17.7%"><div class="dot c1">About me</div></a>
   <a class="node" data-id="research" data-x="860" data-y="110" href="research.html" style="left:86%;top:17.7%"><div class="dot c2">Research</div></a>
-  <a class="node" data-id="sci" data-x="140" data-y="510" href="scicomm.html" style="left:14%;top:82.3%"><div class="dot c3">Science communication</div></a>
+  <a class="node" data-id="sci" data-x="140" data-y="510" href="scicomm.html" style="left:14%;top:82.3%"><div class="dot c3">Science outreach</div></a>
   <a class="node" data-id="cv" data-x="860" data-y="510" href="cv.html" style="left:86%;top:82.3%"><div class="dot c4">CV</div></a>
   <div class="node contact" data-id="contact" data-x="640" data-y="565" style="left:64%;top:91.1%">
     <span class="label">Get in touch</span>
