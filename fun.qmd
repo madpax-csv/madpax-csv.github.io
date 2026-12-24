@@ -13,6 +13,7 @@ Acting, traveling, volleyball, making music with friends, watching football, hos
     <img src="images/glass-menagerie.jpg" alt="Maddy as Amanda in The Glass Menagerie" loading="lazy">
     <img src="images/fun-winnie-snow.jpg" alt="Maddy crouching in the snow with her dog Winnie in a red sweater" loading="lazy">
     <img src="images/fun-iceland.jpg" alt="Maddy and a friend in front of a waterfall in Iceland" loading="lazy">
+    <img src="images/fun-winnie-bench.jpg" alt="Maddy hugging Winnie on a sunny bench" loading="lazy">
     <img src="images/fun-ukulele.jpg" alt="Maddy playing ukulele and singing" loading="lazy">
     <img src="images/fun-friends-princeton.jpg" alt="Selfie of Maddy and two friends in Princeton gear" loading="lazy">
     <img src="images/all-my-sons.jpg" alt="Maddy in a scene from All My Sons" loading="lazy">
